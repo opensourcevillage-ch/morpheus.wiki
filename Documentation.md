@@ -1,11 +1,16 @@
+
+***
 # Guide d'installation - Morpheus veilles
 À l’attention des utilisateurs - Version du 27 mars 2022
 
 # Contact
 
 Mail centralisé du projet :
+
 morpheus.veilles@gmail.com
+
 Marius Weiler : +41 79 751 84 52
+
 Guillaume Dubuis : +41 78 889 51 03
 
 # Introduction
@@ -71,7 +76,3 @@ Le système installé sur les caméras communique avec les serveurs de TAPO pour
 
 # Test de la solution
 sdfsdf
-
-
-
-
