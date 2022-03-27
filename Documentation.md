@@ -1,0 +1,81 @@
+# Guide d'installation - Morpheus veilles
+À l’attention des utilisateurs - Version du 27 mars 2022
+
+# Contact
+
+Mail centralisé du projet
+Marius WEILER
+Guillaume DUBUIS
+morpheus.veilles@gmail.com
+weilerm@protonmail.ch
+guillaume_dubuis@hotmail.com
++41 79 751 84 52
++41 78 889 51 03
+
+# Introduction
+Conçu pour répondre aux besoins des EMS et CAT de l’association ARPEGE, cet outil permet d’assister la surveillance de nuit dans un cadre hospitalier de manière sécurisée avec une attention particulière sur le respect de la vie privée des patients et collaborateurs. 
+
+Basé sur le logiciel libre de droit le plus utilisé en matière de domotique : Home Assistant, Morpheus Veille conjugue efficacité, autonomie et simplicité d’utilisation de manière à accompagner les nuits des veilleurs. Le plugin frigate nvr permettant la reconnaissance d’une silhouette via machine learning ainsi que l’intégration home assistant frigate permettant d’afficher et de cacher les caméras en fonction d’un sensor sont également utilisés. Ces logiciels libres de droit (open source) sont développés par une communauté bénévole et sont mis à disposition gratuitement (aucune licence).
+
+Ce guide d’installation fournit les informations nécessaires à l’installation d’un kit Morpheus : Démarrage du contrôleur, connexion des caméras, et configuration de l’interface pour les utilisateurs. L’installation nécessite de bonnes connaissances informatiques (configuration réseau, modification des paramètres de Home Assistant via page web).
+
+Les captures d’écrans contenues dans les pages qui vont suivre ont été réalisées sous le système d’exploitation Windows 10. Certaines configurations pourraient être amenées à évoluer suite à des mises à jour des différents systèmes, n’hésitez pas à remonter tout changement relatif ou difficultés rencontrées en contactant les adresses de contact (toutes les adresses de contact ci-dessus afin d’assurer une réponse).
+
+En cas de problème lors de l’installation, les personnes de contact pourront vous fournir un support technique payant (prix horaire fixé au cas par cas).
+
+# Présentation du kit de base Morpheus Veilles
+## Schéma réseau du kit
+<<todo : schéma réseau >>
+
+## Matériel dans le kit :
+* D’un contrôleur  (mini PC avec alimentation)
+* De caméras (TAPO C100, avec alimentation)
+* D’un chromecast permettant d’afficher sur un écran les images en cas d’alarme
+* D’une “smart plug” : prise électrique intelligente permettant d’allumer / éteindre électriquement le contrôleur en cas de problème pour effectuer un hard reboot si indisponibilité du contrôleur.
+
+## Matériel nécessaire non compris dans le kit :
+* Écran permettant d’afficher les images du chromecast lors d’une alarme.
+* Tablette ou téléphone IOS ou Android permettant d’accéder aux images en cas d’alarme et de recevoir des notifications
+* Prises électriques avec bouton ON/OFF permettant aux familles et aux collaborateurs de couper électriquement la caméra à tout moment et raccordements électriques supplémentaires pour l’alimentation de la caméra (230V).
+
+## Fichiers envoyés dans le mail d’installation :
+* Guide d’installation (ce document) permettant l’installation par un informaticien.
+* Fichier d’information sur l’installation contenant les mots de passe, et autres informations nécessaires pour la configuration.
+
+# Installation du kit
+1. Vue d’ensemble de la procédure d’installation
+1. Mise en place des différents composants
+1. Configuration réseau initiale
+1. Configuration des caméras
+1. Configuration du contrôleur
+1. Configuration de l’interface home assistant
+1. Finalisation de la configuration réseau
+1. Test de la solution
+
+## Mise en place des différents composants
+
+## Déballage et installation des caméras
+
+## Déballage et installation du contrôleur et de sa “smart plug”
+smart plug = prise électrique intelligente permettant de rallumer le contrôleur à distance pour les maintenances et les 
+
+
+## Configuration réseau initiale
+## Configuration des caméras
+## Configuration du contrôleur
+
+
+
+
+## Configuration de l’interface home assistant
+
+# Finalisation de la configuration réseau
+## Blocage de l’accès internet des caméras
+Le système installé sur les caméras communique avec les serveurs de TAPO pour permettre l’accès à distance. Les images étant envoyées sur des serveurs distants contrôlés par TAPO, il est nécessaire d’isoler les caméras en leur coupant tout accès à internet pour assurer la protection de la vie privée. Bien qu’un “reverse engineering” du firmware des caméras soit possible afin d’éviter l’envoi des données, cette méthode n’étant pas légale, il a été décidé de bloquer simplement l’accès pour éviter l’envoi de données. Différentes solutions permettent selon votre infrastructure informatique de réaliser cette opération, le choix vous revient.
+
+# Test de la solution
+sdfsdf
+
+
+
+
