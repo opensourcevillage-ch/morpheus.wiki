@@ -6,7 +6,6 @@
 # Contact
 
 Mail centralisé du projet :
-
 morpheus.veilles@gmail.com
 
 Marius Weiler : +41 79 751 84 52
