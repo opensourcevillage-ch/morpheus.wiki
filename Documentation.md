@@ -3,14 +3,10 @@
 
 # Contact
 
-Mail centralisé du projet
-Marius WEILER
-Guillaume DUBUIS
+Mail centralisé du projet :
 morpheus.veilles@gmail.com
-weilerm@protonmail.ch
-guillaume_dubuis@hotmail.com
-+41 79 751 84 52
-+41 78 889 51 03
+Marius Weiler : +41 79 751 84 52
+Guillaume Dubuis : +41 78 889 51 03
 
 # Introduction
 Conçu pour répondre aux besoins des EMS et CAT de l’association ARPEGE, cet outil permet d’assister la surveillance de nuit dans un cadre hospitalier de manière sécurisée avec une attention particulière sur le respect de la vie privée des patients et collaborateurs. 
