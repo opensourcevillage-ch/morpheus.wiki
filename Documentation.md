@@ -5,7 +5,7 @@
 
 # Contact
 
-Mail centralisé du projet :
+Courriel centralisé:
 morpheus.veilles@gmail.com
 
 Marius Weiler : +41 79 751 84 52
@@ -19,7 +19,7 @@ Basé sur le logiciel libre de droit le plus utilisé en matière de domotique :
 
 Ce guide d’installation fournit les informations nécessaires à l’installation d’un kit Morpheus : Démarrage du contrôleur, connexion des caméras, et configuration de l’interface pour les utilisateurs. L’installation nécessite de bonnes connaissances informatiques (configuration réseau, modification des paramètres de Home Assistant via page web).
 
-Les captures d’écrans contenues dans les pages qui vont suivre ont été réalisées sous le système d’exploitation Windows 10. Certaines configurations pourraient être amenées à évoluer suite à des mises à jour des différents systèmes, n’hésitez pas à remonter tout changement relatif ou difficultés rencontrées en contactant les adresses de contact (toutes les adresses de contact ci-dessus afin d’assurer une réponse).
+Les captures d’écrans contenues dans les pages qui vont suivre ont été réalisées sous le système d’exploitation Windows 10. Certaines configurations pourraient être amenées à évoluer suite à des mises à jour des différents systèmes, n’hésitez pas à remonter tout changement relatif ou difficultés rencontrées en contactant l'adresse centralisée de contact.
 
 En cas de problème lors de l’installation, les personnes de contact pourront vous fournir un support technique payant (prix horaire fixé au cas par cas).
 
