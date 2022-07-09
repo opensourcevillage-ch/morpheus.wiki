@@ -111,13 +111,13 @@ Vue d'ensemble :
 ## Configuration des caméras
 - partie manuel sur les caméras pour expliquer quels paramètres sont importants à mettre (config des cameras avec l'appli TAPO) (a déplacer car pour info s'ils veulent faire ça eux-meme ou refaire suite à un problème)
 - Reprendre depuis notre DOC interne
+
+
+
 ## Configuration du contrôleur
-### changer l'adresse IP du contrôleur dans le module MQTT
-
-### Mise à jour IP des caméras sur frigate
-Mettre à jour IP des caméras
-
-### redémarrage
+- changer l'adresse IP du contrôleur dans le module MQTT
+- Mise à jour IP des caméras sur frigate
+- Redémarrage
 
 
 
