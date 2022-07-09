@@ -101,11 +101,11 @@ Vue d'ensemble :
 - test de fonctionnement : se connecter a l'ip avec :8123
 
 1. Récupérez les adresses IP des caméras attribuées par le DHCP.
-  - Procédure ?
+  1. Procédure ?
 1. Tester les caméras ? Avec le flux rstp (mp visible) ?
 1. Récupérez l'adresse IP du contrôleur.
 1. Testez la connexion au contrôleur avec le lien suivant https:\\ip_contrôleur:8123
-  - Screen d'une connexion réussie
+  1. Screen d'une connexion réussie
 
 
 ## Configuration des caméras
