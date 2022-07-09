@@ -45,7 +45,6 @@ En cas de problème lors de l’installation, les personnes de contact pourront 
 * Fichier d’information sur l’installation contenant les mots de passe, et autres informations nécessaires pour la configuration : explication infomaniak et solution a réflechir
 
 # Installation du kit
->Avant d’installer le kit Morpheus, préparez vos ... .
 
 Vue d'ensemble :
 
@@ -57,6 +56,8 @@ Vue d'ensemble :
 1. Finalisation de la configuration réseau
 1. Test de la solution
 
+>Avant d’installer le kit Morpheus, préparez vos ... .
+
 ## Mise en place des différents composants
 
 ### Mise en place des caméras
@@ -65,40 +66,51 @@ Vue d'ensemble :
 - Alimenter électriquement (petite info sur la mise en place de boutons pour on off manuellement)
 - Petite info sur les LEDs (pas activées etc)
 
-Les caméras sont fournies préconfigurées.
-1. Fixez les caméras aux murs à l'aide des vises et des gabaris de montage.
-1. Raccordez les caméras avec leurs alimentation à un bloc muni d'un interrupteur.
+
+1. Fixez les caméras aux murs à l'aide des vises et des gabarits de montage.
+1. Raccordez les caméras avec leurs alimentations à un bloc muni d'un interrupteur.
+
+> Les caméras sont fournies préconfigurées. Dès l'allumage, la connexion au WiFi est automatique. Les adresses IP sont fournies par le DHCP. 
+
 > L'interrupteur permet de désactiver manuellement les caméras.
-> Les LED des caméras ont été désactivées.
+
+> Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
 
 
 ### Mise en place du contrôleur
+- Câble réseau
+- s'assurer que le mini pc peut communiquer avec le WLAN des caméras
+- commentaire rapide sur le fait que les caméras et le minipc cablé peuvent communiquer
+- smart plug = prise électrique intelligente permettant de rallumer le contrôleur à distance pour les maintenances et les
 
+1. Placez le contrôleur dans une armoire informatique.
+1. Raccordez le contrôleur au réseau avec un câble Ethernet.
+1. Alimentez le contrôleur avec son alimentation au travers de la smart-plug.
+1. Vérifiez que le contrôleur puisse communiquer avec le WLAN/WiFi des caméras.
 
-#### Brancher le câble réseau
+> Les caméras et le contrôleur communique au travers du WiFi.
 
-#### s'assurer que le mini pc peut communiquer avec le WLAN des caméras
-commentaire rapide sur le fait que les caméras et le minipc cablé peuvent communiquer
-
-#### smart plug : a réflechir
-smart plug = prise électrique intelligente permettant de rallumer le contrôleur à distance pour les maintenances et les 
-
+> Les smart-plug, prises électriques intelligentes, permettent de rallumer le contrôle à distance pour les maintenances et dépannages.
 
 
 ## Configuration réseau
-### Adressage IP des caméras
-Elles ont pris du DHCP vu qu'on a déjà mis le SSID
+- Adressage IP des caméras. Elles ont pris du DHCP vu qu'on a déjà mis le SSID
+- Retrouver les adresses IP données par le DHCP
+- Tester les caméras (en plus pas urgent)
+- Adressage IP du contrôleur. Retrouver l'ip du controlleur
+- test de fonctionnement : se connecter a l'ip avec :8123
 
-#### retrouver les adresses IP données par le DHCP
+1. Récupérez les adresses IP des caméras attribuées par le DHCP.
+  - Procédure ?
+1. Tester les caméras ? Avec le flux rstp (mp visible) ?
+1. Récupérez l'adresse IP du contrôleur.
+1. Testez la connexion au contrôleur avec le lien suivant https:\\ip_contrôleur:8123
+  - Screen d'une connexion réussie
 
-#### tester les caméras (en plus pas urgent)
-
-### Adressage IP du contrôleur
-#### Retrouver l'ip du controlleur
-#### test de fonctionnement : se connecter a l'ip avec :8123
 
 ## Configuration des caméras
-partie manuel sur les caméras pour expliquer quels paramètres sont importants à mettre (config des cameras avec l'appli TAPO) (a déplacer car pour info s'ils veulent faire ça eux-meme ou refaire suite à un problème)
+- partie manuel sur les caméras pour expliquer quels paramètres sont importants à mettre (config des cameras avec l'appli TAPO) (a déplacer car pour info s'ils veulent faire ça eux-meme ou refaire suite à un problème)
+- Reprendre depuis notre DOC interne
 ## Configuration du contrôleur
 ### changer l'adresse IP du contrôleur dans le module MQTT
 
