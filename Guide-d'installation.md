@@ -42,6 +42,23 @@ En cas de problème lors de l’installation, les personnes de contact pourront 
 * Guide d’installation (ce document) permettant l’installation par un informaticien.
 * Fichier d’information sur l’installation contenant les mots de passe, et autres informations nécessaires pour la configuration : explication infomaniak et solution a réflechir
 
+
+# Test de la simulation
+1. Alimentez le contrôleur et les caméras
+1. Raccordez le contrôleur au réseau avec un câble Ethernet
+    > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP.
+1. Repérez les adresses IP du contrôleur et les caméras .
+    > Le host name du contrôleur 👍 : homeassistant
+    > Le hoste name de la caméra : C100_7f85d0 (fin de la mac adressse)
+1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
+1. Connectez-vous à home-assistant
+    > nom d'utilisateur et le mot de passe et se connecter
+1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
+    > 2e ligne de code Exemple
+1. Entrer dans le menu file editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
+    > Exemple
+1. Redémarrer le contrôleur 
+
 # Installation du kit
 
 Vue d'ensemble
