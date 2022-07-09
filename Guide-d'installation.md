@@ -79,7 +79,7 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
     > |------------|------------------------|
     > | password   | fournit dans l'email   |
 1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
-   1. ![image](https://user-images.githubusercontent.com/56079286/178120112-8e2fbbef-568d-4149-985b-d0860a9c8406.png =x250)
+   1. ![image](https://user-images.githubusercontent.com/56079286/178120112-8e2fbbef-568d-4149-985b-d0860a9c8406.png){: height="36px" width="36px"}
    1. 
 
 ``` js
