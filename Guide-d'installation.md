@@ -81,32 +81,26 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
 1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
    1. ![image](https://user-images.githubusercontent.com/56079286/178120112-8e2fbbef-568d-4149-985b-d0860a9c8406.png)
    1. 
-    > mqtt:\
-    >   host: **ip_contrôleur**\
-    >   port: 1883\
-    >   topic_prefix: frigate\
-    >   client_id: frigate\
-    >   user: mqtt\
-    >   password: *******
+
+``` js
+mqtt:
+  host: 192.168.1.167
+  port: 1883
+  topic_prefix: frigate
+  client_id: frigate
+  user: mqtt
+  password: *******
+
+```
+
 1. Entrer dans le menu file editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
-    > cameras:
-    >   Camera1:
-    >     ffmpeg:
-    >       inputs:
-    >         - path: rtsp://Morpheus:8fJs0A0I6N@**ip_caméra**3:554/stream1
-    >           roles:
-    >             - detect
-    >     detect:
-    >       width: 640
-    >       height: 360
-    >       fps: 3
 
 ``` js
 cameras:
   Camera1:
     ffmpeg:
       inputs:
-        - path: rtsp://Morpheus:8fJs0A0I6N@192.168.1.193:554/stream1
+        - path: rtsp://********:********@192.168.1.193:554/stream1
           roles:
             - detect
     detect:
