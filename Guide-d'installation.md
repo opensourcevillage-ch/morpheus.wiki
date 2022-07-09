@@ -57,7 +57,7 @@ Vue d'ensemble
 > Avant d’installer le kit Morpheus, préparez l'identifiants et les mot de passe pour la connexion à home-assistant.
 
 
-# Test du kit
+## Test du kit
 
 L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras dans les chambres. 
 
@@ -73,13 +73,33 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
 
 1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
 1. Connectez-vous à home-assistant avec l'utilisateur administrateur
+
+
     > | login      | HAadmin                |
     > |------------|------------------------|
     > | password   | fournit dans l'email   |
 1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
-    > 2e ligne de code Exemple
+   1. ![image](https://user-images.githubusercontent.com/56079286/178120112-8e2fbbef-568d-4149-985b-d0860a9c8406.png)
+   1. ![image](https://user-images.githubusercontent.com/56079286/178120164-2572b5d3-d21c-4c2b-a267-2a3429651158.png)
+    > mqtt:
+    >   host: **ip_contrôleur**
+    >   port: 1883
+    >   topic_prefix: frigate
+    >   client_id: frigate
+    >   user: mqtt
+    >   password: *******
 1. Entrer dans le menu file editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
-    > Exemple
+    > cameras:
+    >   Camera1:
+    >     ffmpeg:
+    >       inputs:
+    >         - path: rtsp://Morpheus:8fJs0A0I6N@**ip_caméra**3:554/stream1
+    >           roles:
+    >             - detect
+    >     detect:
+    >       width: 640
+    >       height: 360
+    >       fps: 3
 1. Redémarrer le contrôleur 
 
 ## Mise en place des différents composants
@@ -105,7 +125,7 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
 ### Mise en place du contrôleur
 - Câble réseau
 - s'assurer que le mini pc peut communiquer avec le WLAN des caméras
-- commentaire rapide sur le fait que les caméras et le minipc cablé peuvent communiquer
+- commentaire rapide sur le fait que les caméras et le contrôleur peuvent communiquer
 - smart plug = prise électrique intelligente permettant de rallumer le contrôleur à distance pour les maintenances et les
 
 1. Placez le contrôleur dans une armoire informatique.
