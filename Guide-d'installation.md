@@ -26,7 +26,7 @@ En cas de problème lors de l’installation, les personnes de contact pourront 
 # Présentation du kit de base Morpheus Veilles
 ## Schéma réseau du kit
 <<todo : schéma réseau >>
-![image](https://user-images.githubusercontent.com/56079286/178102936-941a4141-f9fd-4678-94be-8669aa05fc84.png)
+![image](https://user-images.githubusercontent.com/56079286/178107200-4ff1c25f-2f32-4782-ad9e-1a4424475dc3.png)
 
 
 ## Matériel dans le kit :
