@@ -101,7 +101,8 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
     >       height: 360
     >       fps: 3
 
-`cameras:
+``` js
+cameras:
   Camera1:
     ffmpeg:
       inputs:
@@ -111,7 +112,9 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
     detect:
       width: 640
       height: 360
-      fps: 3`
+      fps: 3
+```
+
 
 1. Redémarrer le contrôleur 
 
