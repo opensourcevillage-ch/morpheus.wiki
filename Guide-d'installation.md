@@ -5,10 +5,10 @@
 
 # Contact
 
-    >| **Courriel centralisé** | morpheus.veilles@gmail.com  |
-    >|-------------------------|-----------------------------|
-    >| Marius Weiler           | +41 79 751 84 52            |
-    >| Guillaume Dubuis        | +41 78 889 51 03            |
+| **Courriel centralisé** | morpheus.veilles@gmail.com  |
+|-------------------------|-----------------------------|
+| Marius Weiler           | +41 79 751 84 52            |
+| Guillaume Dubuis        | +41 78 889 51 03            |
 
 # Introduction
 Conçu pour répondre aux besoins des EMS et CAT de l’association ARPEGE, cet outil permet d’assister la surveillance de nuit dans un cadre hospitalier de manière sécurisée avec une attention particulière sur le respect de la vie privée des patients et collaborateurs. 
@@ -66,10 +66,10 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
     > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP.
 1. Repérez les adresses IP du contrôleur et les caméras dans le DHCP.
 
-| Matériel   | Hostname                                         |
-|------------|--------------------------------------------------|
-| Contrôleur | homeassistant                                    |
-| Caméras    | C100_[6 derniers caractères de la MAC adrresse ] |
+    >| Matériel   | Hostname                                         |
+    >|------------|--------------------------------------------------|
+    >| Contrôleur | homeassistant                                    |
+    >| Caméras    | C100_[6 derniers caractères de la MAC adrresse ] |
 
 1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
 1. Connectez-vous à home-assistant avec l'utilisateur administrateur
