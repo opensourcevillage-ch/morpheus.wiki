@@ -74,6 +74,7 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
 1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
 1. Connectez-vous à home-assistant avec l'utilisateur administrateur
     > | login      | homeassistant   |
+    > |------------|-----------------|
     > | password   | fournit dans    |
 1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
     > 2e ligne de code Exemple
