@@ -90,7 +90,7 @@ Vue d'ensemble :
 
 > Les caméras et le contrôleur communique au travers du WiFi.
 
-> Les smart-plug, prises électriques intelligentes, permettent de rallumer le contrôle à distance pour les maintenances et dépannages.
+> Les smart-plug, prises électriques intelligentes, permettent de rallumer le contrôleur à distance pour les maintenances et dépannages.
 
 
 ## Configuration réseau
@@ -101,11 +101,11 @@ Vue d'ensemble :
 - test de fonctionnement : se connecter a l'ip avec :8123
 
 1. Récupérez les adresses IP des caméras attribuées par le DHCP.
-  1. Procédure ?
+    * Procédure ?
 1. Tester les caméras ? Avec le flux rstp (mp visible) ?
 1. Récupérez l'adresse IP du contrôleur.
 1. Testez la connexion au contrôleur avec le lien suivant https:\\ip_contrôleur:8123
-  1. Screen d'une connexion réussie
+    * Screen d'une connexion réussie
 
 
 ## Configuration des caméras
