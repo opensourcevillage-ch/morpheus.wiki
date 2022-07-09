@@ -26,7 +26,7 @@ En cas de problème lors de l’installation, les personnes de contact pourront 
 # Présentation du kit de base Morpheus Veilles
 ## Schéma réseau du kit
 <<todo : schéma réseau >>
-![image](https://user-images.githubusercontent.com/56079286/178101766-1b60e03b-9fdf-4664-b496-b6f067a65998.png)
+![image](https://user-images.githubusercontent.com/56079286/178102936-941a4141-f9fd-4678-94be-8669aa05fc84.png)
 
 
 ## Matériel dans le kit :
@@ -45,6 +45,8 @@ En cas de problème lors de l’installation, les personnes de contact pourront 
 * Fichier d’information sur l’installation contenant les mots de passe, et autres informations nécessaires pour la configuration : explication infomaniak et solution a réflechir
 
 # Installation du kit
+>Avant d’installer le kit Morpheus, préparez vos ... .
+
 Vue d'ensemble :
 
 1. Mise en place des différents composants
@@ -58,10 +60,16 @@ Vue d'ensemble :
 ## Mise en place des différents composants
 
 ### Mise en place des caméras
-Caméras déjà préconfigurées
-Fixer
-Alimenter électriquement (petite info sur la mise en place de boutons pour on off manuellement)
-Petite info sur les LEDs (pas activées etc)
+- Caméras déjà préconfigurées
+- Fixer
+- Alimenter électriquement (petite info sur la mise en place de boutons pour on off manuellement)
+- Petite info sur les LEDs (pas activées etc)
+
+Les caméras sont fournies préconfigurées.
+1. Fixez les caméras aux murs à l'aide des vises et des gabaris de montage.
+1. Raccordez les caméras avec leurs alimentation à un bloc muni d'un interrupteur.
+> L'interrupteur permet de désactiver manuellement les caméras.
+> Les LED des caméras ont été désactivées.
 
 
 ### Mise en place du contrôleur
