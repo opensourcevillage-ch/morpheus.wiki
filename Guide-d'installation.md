@@ -80,14 +80,14 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
     > | password   | fournit dans l'email   |
 1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
    1. ![image](https://user-images.githubusercontent.com/56079286/178120112-8e2fbbef-568d-4149-985b-d0860a9c8406.png)
-   1. ![image](https://user-images.githubusercontent.com/56079286/178120164-2572b5d3-d21c-4c2b-a267-2a3429651158.png)
-    > mqtt:
-    >   host: **ip_contrôleur**
-    >   port: 1883
-    >   topic_prefix: frigate
-    >   client_id: frigate
-    >   user: mqtt
-    >   password: *******
+   1. 
+    > mqtt:\
+    >   host: **ip_contrôleur**\
+    >   port: 1883\
+    >   topic_prefix: frigate\
+    >   client_id: frigate\
+    >   user: mqtt\
+    >   password: *******\
 1. Entrer dans le menu file editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
     > cameras:
     >   Camera1:
