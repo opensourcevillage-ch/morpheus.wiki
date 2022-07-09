@@ -66,10 +66,10 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
     > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP.
 1. Repérez les adresses IP du contrôleur et les caméras dans le DHCP.
 
-    > | Matériel   | Hostname                                         |
-      |------------|--------------------------------------------------|
-      | Contrôleur | homeassistant                                    |
-      | Caméras    | C100_[6 derniers caractères de la MAC adrresse ] |
+| Matériel   | Hostname                                         |
+|------------|--------------------------------------------------|
+| Contrôleur | homeassistant                                    |
+| Caméras    | C100_[6 derniers caractères de la MAC adrresse ] |
 
 1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
 1. Connectez-vous à home-assistant avec l'utilisateur administrateur
