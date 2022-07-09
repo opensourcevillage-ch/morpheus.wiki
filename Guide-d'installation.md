@@ -73,9 +73,9 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
 
 1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
 1. Connectez-vous à home-assistant avec l'utilisateur administrateur
-    > | login      | homeassistant   |
-    > |------------|-----------------|
-    > | password   | fournit dans    |
+    > | login      | HAadmin                |
+    > |------------|------------------------|
+    > | password   | fournit dans l'email   |
 1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
     > 2e ligne de code Exemple
 1. Entrer dans le menu file editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
@@ -93,7 +93,7 @@ L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras 
 
 1. Fixez les caméras aux murs à l'aide des vises et des gabarits de montage.
 1. Raccordez les caméras avec leurs alimentations à un bloc muni d'un interrupteur.
-1. Configurer les zones de détection dans 
+1. Configurer les zones de détection dans home-assistant
 
 > Les caméras sont fournies préconfigurées. Dès l'allumage, la connexion au WiFi est automatique. Les adresses IP sont fournies par le DHCP. 
 
