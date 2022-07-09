@@ -42,36 +42,44 @@ En cas de problème lors de l’installation, les personnes de contact pourront 
 * Guide d’installation (ce document) permettant l’installation par un informaticien.
 * Fichier d’information sur l’installation contenant les mots de passe, et autres informations nécessaires pour la configuration : explication infomaniak et solution a réflechir
 
-
-# Test de la simulation
-1. Alimentez le contrôleur et les caméras
-1. Raccordez le contrôleur au réseau avec un câble Ethernet
-    > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP.
-1. Repérez les adresses IP du contrôleur et les caméras .
-    > Le host name du contrôleur 👍 : homeassistant
-    > Le hoste name de la caméra : C100_7f85d0 (fin de la mac adressse)
-1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
-1. Connectez-vous à home-assistant
-    > nom d'utilisateur et le mot de passe et se connecter
-1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
-    > 2e ligne de code Exemple
-1. Entrer dans le menu file editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
-    > Exemple
-1. Redémarrer le contrôleur 
-
 # Installation du kit
 
 Vue d'ensemble
 
-1. Mise en place des différents composants
-1. Configuration réseau initiale
+1. Test du kit
+1. Fixation des caméras
 1. Configuration des caméras
 1. Configuration du contrôleur
 1. Configuration de l’interface home assistant
 1. Finalisation de la configuration réseau
 1. Test de la solution
 
->Avant d’installer le kit Morpheus, préparez vos ... .
+> Avant d’installer le kit Morpheus, préparez l'identifiants et les mot de passe pour la connexion à home-assistant.
+
+
+# Test du kit
+
+L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras dans les chambres. 
+
+1. Alimentez le contrôleur et les caméras avec leurs alimentations respectives.
+1. Raccordez le contrôleur au réseau avec un câble Ethernet.
+    > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP.
+1. Repérez les adresses IP du contrôleur et les caméras dans le DHCP.
+
+    > | Matériel   | Hostname                                         |
+      |------------|--------------------------------------------------|
+      | Contrôleur | homeassistant                                    |
+      | Caméras    | C100_[6 derniers caractères de la MAC adrresse ] |
+
+1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
+1. Connectez-vous à home-assistant avec l'utilisateur administrateur
+    > | login      | homeassistant                                    |
+      | password   | fournit dans  |
+1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
+    > 2e ligne de code Exemple
+1. Entrer dans le menu file editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
+    > Exemple
+1. Redémarrer le contrôleur 
 
 ## Mise en place des différents composants
 
@@ -84,6 +92,7 @@ Vue d'ensemble
 
 1. Fixez les caméras aux murs à l'aide des vises et des gabarits de montage.
 1. Raccordez les caméras avec leurs alimentations à un bloc muni d'un interrupteur.
+1. Configurer les zones de détection dans 
 
 > Les caméras sont fournies préconfigurées. Dès l'allumage, la connexion au WiFi est automatique. Les adresses IP sont fournies par le DHCP. 
 
