@@ -116,9 +116,20 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
 Le système installé sur les caméras communique avec les serveurs de TAPO pour permettre l’accès à distance. Les images étant envoyées sur des serveurs distants contrôlés par TAPO, il est nécessaire d’isoler les caméras en leur coupant tout accès à internet pour assurer la protection de la vie privée. Différentes solutions permettent selon votre infrastructure informatique de réaliser cette opération.
 
 ## Fixation des caméras
-Les caméras doivent être placées au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit, exemple
+
+### Positionnement dans la chambre
+Les caméras doivent être placées au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit :
+
 ![image](https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png)
 
+> cette disposition permet de repérer une silhouette dans toute la chambre, tout en apercevant une partie du lit pour vérifier la présence du patient
+
+
+### Mise en place d'une prise avec bouton on / off
+Afin que les familles et les soignants puissent couper l'alimentation électrique de la caméra, l'installation d'une prise on/off est nécessaire. L'interrupteur peut être placé sur la tâble de nuit.
+Exemple de modèle utilisé : 
+
+https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-interrupteur-noir-5-prises-2-m/p/1282235
 
 ### Mise en place des caméras
 - Caméras déjà préconfigurées
