@@ -1,6 +1,3 @@
-
-***
-# Guide d'installation - Morpheus veilles
 À l’attention des utilisateurs - Version du 27 mars 2022
 
 # Contact
