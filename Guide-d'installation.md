@@ -150,7 +150,9 @@ Exemple de modèles utilisés :
 
 
 ## Modification des zones de détection
-1. Dans le menu gauche cliquez sur Frigate
+1. Dans le menu gauche cliquez sur Settings puis Add-ons puis Frigate. Enfin cliquez sur **Open Web UI** (voir capture ci-dessous)
+![image](https://user-images.githubusercontent.com/22891174/178161638-cbd4894d-e19f-4377-aa8a-5ed61e148323.png)
+> Ne cochez pas "show in side bar", cela permettrait à l'utilisateur veilles d'accéder à Frigate et de voir les caméras même lorsqu'aucune alerte n'est levée.
 2. Cliquez la caméra sur laquelle vous voulez régler les zones
 3. En haut à droite de l'image, cliquez sur Debug (voir capture d'écran ci-dessous)
 ![image](https://user-images.githubusercontent.com/22891174/178149326-7cb43f97-7393-4dc2-a724-7b9c2bf84149.png)
