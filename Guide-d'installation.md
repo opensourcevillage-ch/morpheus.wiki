@@ -122,8 +122,8 @@ Les caméras doivent être placées au dessus du lit, orientée vers la chambre 
 
 > L'exemple de placement, ci-dessous, permet de repérer une silhouette dans toute la chambre, tout en apercevant 
   une partie du lit pour vérifier la présence du patient
-  <img src="https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png"  width=60% 
-   height=60%>
+  <center><img src="https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png"  width=60% 
+   height=60%></center>
 
 ### Mise en place d'une prise avec bouton on / off
 Afin que les familles et les soignants puissent couper l'alimentation électrique de la caméra, l'installation d'une prise on/off est nécessaire. L'interrupteur peut être placé sur la tâble de nuit.
