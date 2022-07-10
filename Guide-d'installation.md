@@ -1,12 +1,9 @@
 À l’attention des utilisateurs - Version du 27 mars 2022
-
 # Contact
-
 | **Courriel centralisé** | morpheus.veilles@gmail.com  |
 |-------------------------|-----------------------------|
 | Marius Weiler           | +41 79 751 84 52            |
 | Guillaume Dubuis        | +41 78 889 51 03            |
-
 
 # Installation du kit
 Vue d'ensemble
