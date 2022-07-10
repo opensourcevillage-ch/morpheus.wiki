@@ -68,9 +68,6 @@ cameras:
 6. Redémarrer le contrôleur 
 
 ## Configuration des caméras
-- partie manuel sur les caméras pour expliquer quels paramètres sont importants à mettre (config des cameras avec l'appli TAPO) (a déplacer car pour info s'ils veulent faire ça eux-meme ou refaire suite à un problème)
-- Reprendre depuis notre DOC interne
-
 Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo disponible sur le [Play Store](https://www.frandroid.com/wp-content/plugins/humanoid-apps/url.php?app=1175231&store=google) et sur l'[App Store](https://www.frandroid.com/wp-content/plugins/humanoid-apps/url.php?app=1175231&store=ios). Il est nécessaire de créer un compte et de s'y connecter.
 
 ### Ajouter des caméras
@@ -116,11 +113,11 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
 
 ## Finalisation de la configuration réseau
 ### Blocage de l’accès internet des caméras
-Le système installé sur les caméras communique avec les serveurs de TAPO pour permettre l’accès à distance. Les images étant envoyées sur des serveurs distants contrôlés par TAPO, il est nécessaire d’isoler les caméras en leur coupant tout accès à internet pour assurer la protection de la vie privée. Bien qu’un “reverse engineering” du firmware des caméras soit possible afin d’éviter l’envoi des données, cette méthode n’étant pas légale, il a été décidé de bloquer simplement l’accès pour éviter l’envoi de données. Différentes solutions permettent selon votre infrastructure informatique de réaliser cette opération, le choix vous revient.
-
+Le système installé sur les caméras communique avec les serveurs de TAPO pour permettre l’accès à distance. Les images étant envoyées sur des serveurs distants contrôlés par TAPO, il est nécessaire d’isoler les caméras en leur coupant tout accès à internet pour assurer la protection de la vie privée. Différentes solutions permettent selon votre infrastructure informatique de réaliser cette opération.
 
 ## Fixation des caméras
-Doivent être placée au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit
+Les caméras doivent être placées au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit, exemple
+
 ### Mise en place des caméras
 - Caméras déjà préconfigurées
 - Fixer
