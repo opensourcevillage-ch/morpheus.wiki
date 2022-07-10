@@ -42,3 +42,8 @@ En cas de problème lors de l’installation, les personnes de contact pourront 
 ## Fichiers envoyés dans le mail d’installation
 * Guide d’installation (ce document) permettant l’installation par un informaticien.
 * Fichier d’information sur l’installation contenant les mots de passe, et autres informations nécessaires pour la configuration : explication infomaniak et solution a réflechir
+
+
+Pour accéder à la documentation d'installation : [Cliquez-ici - Guide d'installation](https://github.com/opensourcevillage-ch/morpheus/wiki/Guide-d'installation)
+
+Pour accéder au mode d'emploi : [Cliquez-ici - Mode d'emploi](https://github.com/opensourcevillage-ch/morpheus/wiki/Mode-d'emploi)
