@@ -39,27 +39,25 @@
 1. Accédez à Home Assistant à travers un navigateur web avec le lien suivant http://ip_controleur:8123
 2. Connectez-vous à home-assistant avec l'utilisateur administrateur reçu par mail
 
-3. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
+3. Entrez dans le menu file editor et modifiez le fichier frigate.yml
+> Vous pouvez trouver le fichier frigate.yml en cliquant sur le dossier en haut à gauche
+
 ![image](https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png)
 
-``` js
+4. Modifiez l'adresse "host" et remplacez par l'adresse de votre controleur
+``` python
 mqtt:
-  host: 192.168.1.167
-  port: 1883
-  topic_prefix: frigate
-  client_id: frigate
-  user: mqtt
-  password: *******
+  host: 192.168.1.102
 ```
 
-1. Dans le menu : File editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
+5. Modifiez les adresses ip des caméras dans le fichier frigate.yaml
 
-``` js
+``` python
 cameras:
   Camera1:
     ffmpeg:
       inputs:
-        - path: rtsp://********:********@192.168.1.193:554/stream1
+        - path: rtsp://*******:******@192.168.1.103:554/stream1
           roles:
             - detect
     detect:
@@ -67,9 +65,7 @@ cameras:
       height: 360
       fps: 3
 ```
-
-
-1. Redémarrer le contrôleur 
+6. Redémarrer le contrôleur 
 
 ## Configuration des caméras
 - partie manuel sur les caméras pour expliquer quels paramètres sont importants à mettre (config des cameras avec l'appli TAPO) (a déplacer car pour info s'ils veulent faire ça eux-meme ou refaire suite à un problème)
