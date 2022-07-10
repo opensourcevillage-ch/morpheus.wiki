@@ -6,35 +6,35 @@
 | Guillaume Dubuis        | +41 78 889 51 03            |
 
 # Installation du kit
-Vue d'ensemble
-
-1. Test du kit
-1. Fixation des caméras
-1. Configuration des caméras
-1. Configuration du contrôleur
-1. Configuration de l’interface home assistant
-1. Finalisation de la configuration réseau
-1. Test de la solution
-
-> Avant d’installer le kit Morpheus, préparez l'identifiants et les mot de passe pour la connexion à home-assistant.
+## Étapes
+1. Branchements et adresses IP
+2. Configuration de home assistant
+3. Configuration des caméras
+4. Finalisation de la configuration réseau
+5. Fixation des caméras
+6. Modifier les zones de détection
+7. Test de la solution
 
 
-## Test du kit
-
-L'objectif de ce sous-chapitre est de tester le kit avant de fixer les caméras dans les chambres. 
-
-1. Alimentez le contrôleur et les caméras avec leurs alimentations respectives.
+## Branchements et adresses IP
+1. Alimentez le contrôleur, les caméras ainsi que le chromecast avec leurs alimentations respectives.
 1. Raccordez le contrôleur au réseau avec un câble Ethernet.
     > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP.
-1. Repérez les adresses IP du contrôleur et les caméras dans le DHCP.
+1. Sur le DHCP, fixez les adresses IP (réservations) du contrôlleur, des caméras, ainsi que du chromecast
+1. Repérez et listez les adresses IP du contrôleur et les caméras dans le DHCP
 
-    >| Matériel   | Hostname                                         |
-    >|------------|--------------------------------------------------|
-    >| Contrôleur | homeassistant                                    |
-    >| Caméras    | C100_[6 derniers caractères de la MAC adrresse ] |
+    >| Matériel | Hostname | @ip                                          |
+    >|-|-|-|
+    >| Controleur | homeassistant | 192.168.1.x |
+    >| ChromeCast | Chromecast | 192.168.1.x |
+    >| Camera1 | C100_xxxxxx | 192.168.1.x |
+    >| Camera2 | C100_xxxxxx | 192.168.1.x |
+    >| Camera3 | C100_xxxxxx | 192.168.1.x |
+    >| Camera4 | C100_xxxxxx | 192.168.1.x |
+    >| Camera5 | C100_xxxxxx | 192.168.1.x |
 
-1. Accédez à home-assistant à travers un navigateur web avec le lien suivant http:\\ip_contrôleur:8123
-1. Connectez-vous à home-assistant avec l'utilisateur administrateur
+1. Accédez à Home Assistant à travers un navigateur web avec le lien suivant http://ip_controleur:8123
+1. Connectez-vous à home-assistant avec l'utilisateur administrateur reçu par mail
 
 
     > | login      | HAadmin                |
@@ -146,4 +146,6 @@ cameras:
 ## Blocage de l’accès internet des caméras
 Le système installé sur les caméras communique avec les serveurs de TAPO pour permettre l’accès à distance. Les images étant envoyées sur des serveurs distants contrôlés par TAPO, il est nécessaire d’isoler les caméras en leur coupant tout accès à internet pour assurer la protection de la vie privée. Bien qu’un “reverse engineering” du firmware des caméras soit possible afin d’éviter l’envoi des données, cette méthode n’étant pas légale, il a été décidé de bloquer simplement l’accès pour éviter l’envoi de données. Différentes solutions permettent selon votre infrastructure informatique de réaliser cette opération, le choix vous revient.
 
+# Fixation des caméras
+Doivent être placée au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit
 # Test de la solution
