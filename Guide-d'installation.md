@@ -128,7 +128,7 @@ Les caméras doivent être placées au dessus du lit, orientée vers la chambre 
 ### Mise en place d'une prise avec bouton on / off
 Afin que les familles et les soignants puissent couper l'alimentation électrique de la caméra, l'installation d'une prise on/off est nécessaire. L'interrupteur peut être placé sur la tâble de nuit.
 Exemple de modèle utilisé : 
-
+![image](https://user-images.githubusercontent.com/22891174/178144304-bd3c1418-d656-4432-a845-1533f6a3e4e3.png)
 https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-interrupteur-noir-5-prises-2-m/p/1282235
 
 ### Mise en place des caméras
