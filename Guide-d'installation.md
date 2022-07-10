@@ -132,6 +132,7 @@ Exemple de modèles utilisés :
 ![image](https://user-images.githubusercontent.com/22891174/178144304-bd3c1418-d656-4432-a845-1533f6a3e4e3.png)
 
 [ Cliquez-ici pour suivre le lien sur le site my-store](https://www.my-store.ch/fr/multimedia/steffen/cables-deconomie-denergie/steffen-cable-deconomie-denergie-mouse-td-3x1mm2-2m-avec-interrupteur-a-bascule/p/19221273?utm_source=google&utm_medium=cpc&gclid=Cj0KCQjw8amWBhCYARIsADqZJoV9QBOEhKt2h00OCKMjDYAdrsr0su2ErXBCTdlhcqNlmxdRZ7VaXQQaAgVAEALw_wcB)
+![image](https://user-images.githubusercontent.com/22891174/178145428-f09a24bd-2753-4be7-a418-e05bbbc05932.png)
 
 
 
