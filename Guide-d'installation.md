@@ -41,8 +41,8 @@
 
 3. Entrez dans le menu file editor et modifiez le fichier frigate.yml
     > Vous pouvez trouver le fichier frigate.yml en cliquant sur le dossier en haut à gauche
-
-<img src="[img_link](https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png)"  width=50% height=50%>
+![img_link](https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png)
+<img src="https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png"  width=50% height=50%>
 
 4. Modifiez l'adresse "host" et remplacez par l'adresse de votre controleur
 ``` python
@@ -73,7 +73,7 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
 ### Ajouter des caméras
 
 1.  Alimenter la caméra
-     >  **Réinitialisation** : Lorsque la caméra est sous tension,          appuyez sur le bouton Reset et maintenez-le enfoncé pendant au moins 5 secondes jusqu'à ce que la LED clignote en rouge. La caméra se réinitialise et redémarre. 
+     >  **Réinitialisation** : Lorsque la caméra est sous tension, appuyez sur le bouton Reset et maintenez-le enfoncé pendant au moins 5 secondes jusqu'à ce que la LED clignote en rouge. La caméra se réinitialise et redémarre. 
 2.  Ouvrir l'application TP-Link Tapo 
 3. Se connecter au Wi-Fi de la caméra
 4.  Se connecter au Wi-Fi du site
