@@ -18,13 +18,13 @@
 
 ## Branchements et adresses IP
 1. Alimentez le contrôleur, les caméras ainsi que le chromecast avec leurs alimentations respectives.
-> Le controleur doit être branché électriquement sur la smartplug pour qu'elle puisse couper l'alimentation pour un redémarage à distance si besoin
+    > Le controleur doit être branché électriquement sur la smartplug pour qu'elle puisse couper l'alimentation pour un redémarage à distance si besoin
 2. Raccordez le contrôleur au réseau avec un câble Ethernet.
-    > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP.
+    > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP (le SSID et mot de passe de votre WIFI a été configuré avant l'envoi du kit).
 1. Sur le DHCP, fixez les adresses IP (réservations) du contrôlleur, des caméras, ainsi que du chromecast
 1. Repérez et listez les adresses IP du contrôleur et les caméras dans le DHCP
 
-    >| Matériel | Hostname | @ip                                          |
+    >| Matériel | Hostname | @ip |
     >|-|-|-|
     >| Controleur | homeassistant | 192.168.1.x |
     >| ChromeCast | Chromecast | 192.168.1.x |
@@ -40,7 +40,7 @@
 2. Connectez-vous à home-assistant avec l'utilisateur administrateur reçu par mail
 
 3. Entrez dans le menu file editor et modifiez le fichier frigate.yml
-> Vous pouvez trouver le fichier frigate.yml en cliquant sur le dossier en haut à gauche
+    > Vous pouvez trouver le fichier frigate.yml en cliquant sur le dossier en haut à gauche
 
 ![image](https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png)
 
@@ -118,7 +118,7 @@ Le système installé sur les caméras communique avec les serveurs de TAPO pour
 ## Fixation des caméras
 
 ### Positionnement dans la chambre
-Les caméras doivent être placées au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit :
+Les caméras doivent être placées au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit. Cela permet d'éviter des détection de la personne dans son lit. Si la caméra était placée de l'autre côté de la chambre, la zone d'exclusion pourrait couper la zone de détection d'une personne entre la caméra et le lit. Exemple de placement correct :
 
 ![image](https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png)
 
@@ -142,27 +142,17 @@ Exemple de modèles utilisés :
 
 1. Fixez les caméras aux murs à l'aide des visses et gabarits de montage.
 2. Raccordez les caméras avec leurs alimentations à la multiprise munie de l'interrupteur
-> Les caméras sont fournies préconfigurées. Dès l'allumage, la connexion au WiFi est automatique. Les adresses IP sont fournies par le DHCP. 
+   > Les caméras sont fournies préconfigurées. Dès l'allumage, la connexion au WiFi est automatique. Les adresses IP sont fournies par le DHCP. 
 
-> Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
+   > Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
 
 
 # Modification des zones de détection
 
 
+
 # Test de la solution
-
-- smart plug = prise électrique intelligente permettant de rallumer le contrôleur à distance pour les maintenances et les
-
-1. Placez le contrôleur dans une armoire informatique.
-1. Raccordez le contrôleur au réseau avec un câble Ethernet.
-1. Alimentez le contrôleur avec son alimentation au travers de la smart-plug.
-1. Vérifiez que le contrôleur puisse communiquer avec le WLAN/WiFi des caméras.
-
-> Les caméras et le contrôleur communique au travers du WiFi.
-
-> Les smart-plug, prises électriques intelligentes, permettent de rallumer le contrôleur à distance pour les maintenances et dépannages.
-
+w
 
 # Modification des heures de surveillance
 
