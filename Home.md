@@ -4,7 +4,7 @@ Pour accéder à la documentation utilisateur : [Cliquez-ici - Mode d'emploi](ht
 
 Pour accéder à la documentation d'installation : [Cliquez-ici - Guide d'installation](https://github.com/opensourcevillage-ch/morpheus/wiki/Guide-d'installation)
 
-# Contact
+# Contacts
 | **Courriel centralisé** | morpheus.veilles@gmail.com  |
 |-------------------------|-----------------------------|
 | Marius Weiler           | +41 79 751 84 52            |
