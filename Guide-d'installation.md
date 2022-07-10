@@ -117,6 +117,8 @@ Le système installé sur les caméras communique avec les serveurs de TAPO pour
 
 ## Fixation des caméras
 Les caméras doivent être placées au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit, exemple
+![image](https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png)
+
 
 ### Mise en place des caméras
 - Caméras déjà préconfigurées
