@@ -40,6 +40,8 @@
 2. Connectez-vous à home-assistant avec l'utilisateur administrateur reçu par mail
 
 3. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
+![image](https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png)
+
 ``` js
 mqtt:
   host: 192.168.1.167
