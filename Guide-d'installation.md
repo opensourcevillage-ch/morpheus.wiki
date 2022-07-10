@@ -41,8 +41,8 @@
 
 3. Entrez dans le menu file editor et modifiez le fichier frigate.yml
     > Vous pouvez trouver le fichier frigate.yml en cliquant sur le dossier en haut à gauche\
-    > <img src="https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png"  width=50% 
-       height=50%>
+    > <img src="https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png"  width=60% 
+       height=60%>
 
 4. Modifiez l'adresse "host" et remplacez par l'adresse de votre controleur
 ``` python
@@ -120,7 +120,8 @@ Le système installé sur les caméras communique avec les serveurs de TAPO pour
 ### Positionnement dans la chambre
 Les caméras doivent être placées au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit. Cela permet d'éviter des détection de la personne dans son lit. Si la caméra était placée de l'autre côté de la chambre, la zone d'exclusion pourrait couper la zone de détection d'une personne entre la caméra et le lit. Exemple de placement correct :
 
-![image](https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png)
+<img src="https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png"  width=60% 
+       height=60%>
 
 > cette disposition permet de repérer une silhouette dans toute la chambre, tout en apercevant une partie du lit pour vérifier la présence du patient
 
@@ -130,13 +131,15 @@ Afin que les familles et les soignants puissent couper l'alimentation électriqu
 Exemple de modèles utilisés : 
 
 1. [ Cliquez-ici pour suivre le lien sur le site d'Obi](https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-interrupteur-noir-5-prises-2-m/p/1282235)
-![image](https://user-images.githubusercontent.com/22891174/178144304-bd3c1418-d656-4432-a845-1533f6a3e4e3.png)
+
+     <img src="https://user-images.githubusercontent.com/22891174/178144304-bd3c1418-d656-4432-a845-1533f6a3e4e3.png"  width=60% 
+      height=60%>
 
 
 2. [ Cliquez-ici pour suivre le lien sur le site my-store](https://www.my-store.ch/fr/multimedia/steffen/cables-deconomie-denergie/steffen-cable-deconomie-denergie-mouse-td-3x1mm2-2m-avec-interrupteur-a-bascule/p/19221273?utm_source=google&utm_medium=cpc&gclid=Cj0KCQjw8amWBhCYARIsADqZJoV9QBOEhKt2h00OCKMjDYAdrsr0su2ErXBCTdlhcqNlmxdRZ7VaXQQaAgVAEALw_wcB)
-![image](https://user-images.githubusercontent.com/22891174/178145428-f09a24bd-2753-4be7-a418-e05bbbc05932.png)
 
-
+     <img src="https://user-images.githubusercontent.com/22891174/178145428-f09a24bd-2753-4be7-a418-e05bbbc05932.png"  width=60% 
+      height=60%>
 
 ### Fixation au mur 
 
