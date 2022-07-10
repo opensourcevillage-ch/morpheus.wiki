@@ -32,14 +32,12 @@
     >| Camera3 | C100_xxxxxx | 192.168.1.x |
     >| Camera4 | C100_xxxxxx | 192.168.1.x |
     >| Camera5 | C100_xxxxxx | 192.168.1.x |
+    
+## Configuration de home assistant
 
 1. Accédez à Home Assistant à travers un navigateur web avec le lien suivant http://ip_controleur:8123
 1. Connectez-vous à home-assistant avec l'utilisateur administrateur reçu par mail
 
-
-    > | login      | HAadmin                |
-    > |------------|------------------------|
-    > | password   | fournit dans l'email   |
 1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
    1. ![image](https://user-images.githubusercontent.com/56079286/178120112-8e2fbbef-568d-4149-985b-d0860a9c8406.png){: height="36px" width="36px"}
    1. 
@@ -75,23 +73,6 @@ cameras:
 1. Redémarrer le contrôleur 
 
 ## Mise en place des différents composants
-
-### Mise en place des caméras
-- Caméras déjà préconfigurées
-- Fixer
-- Alimenter électriquement (petite info sur la mise en place de boutons pour on off manuellement)
-- Petite info sur les LEDs (pas activées etc)
-
-
-1. Fixez les caméras aux murs à l'aide des vises et des gabarits de montage.
-1. Raccordez les caméras avec leurs alimentations à un bloc muni d'un interrupteur.
-1. Configurer les zones de détection dans home-assistant
-
-> Les caméras sont fournies préconfigurées. Dès l'allumage, la connexion au WiFi est automatique. Les adresses IP sont fournies par le DHCP. 
-
-> L'interrupteur permet de désactiver manuellement les caméras.
-
-> Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
 
 
 ### Mise en place du contrôleur
@@ -200,14 +181,12 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
 1.  Redémarrer la caméra (~1 min)
 
 
+
 ## Configuration du contrôleur
 - changer l'adresse IP du contrôleur dans le module MQTT
 - Mise à jour IP des caméras sur frigate
 - Redémarrage
 
-
-
-## Configuration de l’interface home assistant
 
 
 
@@ -217,4 +196,22 @@ Le système installé sur les caméras communique avec les serveurs de TAPO pour
 
 # Fixation des caméras
 Doivent être placée au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit
+### Mise en place des caméras
+- Caméras déjà préconfigurées
+- Fixer
+- Alimenter électriquement (petite info sur la mise en place de boutons pour on off manuellement)
+- Petite info sur les LEDs (pas activées etc)
+
+
+1. Fixez les caméras aux murs à l'aide des vises et des gabarits de montage.
+1. Raccordez les caméras avec leurs alimentations à un bloc muni d'un interrupteur.
+1. Configurer les zones de détection dans home-assistant
+
+> Les caméras sont fournies préconfigurées. Dès l'allumage, la connexion au WiFi est automatique. Les adresses IP sont fournies par le DHCP. 
+
+> L'interrupteur permet de désactiver manuellement les caméras.
+
+> Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
+
+
 # Test de la solution
