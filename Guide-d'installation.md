@@ -149,7 +149,31 @@ Exemple de modèles utilisés :
    > Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
 
 
-# Modification des zones de détection
+## Modification des zones de détection
+1. Dans le menu gauche cliquez sur Frigate
+2. Cliquez la caméra sur laquelle vous voulez régler les zones
+3. En haut à droite de l'image, cliquez sur Debug (voir capture d'écran ci-dessous)
+
+4. En dessous de l'image, cliquez sur "show options" puis "mask & Zone creator"
+5. A droite de "Motion Mask" cliquez sur "add" et cliquez dans les 4 coins de la zone du lit
+   > il faut régler la zone proche du bord par lequel le patient se lève afin d'assurer une bonne détection lorsque le patient est au bord du lit
+6. Après avoir terminé le rectangle du lit, cliquer sur "copy" (à gauche du bouton "add"
+7. Il faut maintenant coller dans le fichier de configuration de la caméra : Menu de gauche / File Editor puis coller après la caméra, au même niveau que detect comme ci-dessous :
+``` python
+  Camera1:
+    ffmpeg:
+      inputs:
+        - path: rtsp://Morpheus:8fJs0A0I6N@192.168.1.193:554/stream1
+          roles:
+            - detect
+    detect:
+      width: 640
+      height: 360
+      fps: 3
+    motion:
+      mask:    
+        - 338,233,32,233,0,360,411,360
+```
 
 
 
