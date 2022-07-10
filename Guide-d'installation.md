@@ -164,7 +164,7 @@ Exemple de modèles utilisés :
   Camera1:
     ffmpeg:
       inputs:
-        - path: rtsp://Morpheus:8fJs0A0I6N@192.168.1.193:554/stream1
+        - path: rtsp://*******:*******@192.168.1.193:554/stream1
           roles:
             - detect
     detect:
