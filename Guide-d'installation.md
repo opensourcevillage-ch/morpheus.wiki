@@ -37,12 +37,9 @@
 ## Configuration de home assistant
 
 1. Accédez à Home Assistant à travers un navigateur web avec le lien suivant http://ip_controleur:8123
-1. Connectez-vous à home-assistant avec l'utilisateur administrateur reçu par mail
+2. Connectez-vous à home-assistant avec l'utilisateur administrateur reçu par mail
 
-1. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
-   1. ![image](https://user-images.githubusercontent.com/56079286/178120112-8e2fbbef-568d-4149-985b-d0860a9c8406.png){: height="36px" width="36px"}
-   1. 
-
+3. Entrer dans le menu file editor, modifiez les adresses ip du contrôleur dans le fichier frigate.yaml
 ``` js
 mqtt:
   host: 192.168.1.167
@@ -51,10 +48,9 @@ mqtt:
   client_id: frigate
   user: mqtt
   password: *******
-
 ```
 
-1. Entrer dans le menu file editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
+1. Dans le menu : File editor, modifiez les adresses ip des caméras dans le fichier frigate.yaml
 
 ``` js
 cameras:
