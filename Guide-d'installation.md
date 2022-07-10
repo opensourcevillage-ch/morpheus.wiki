@@ -42,7 +42,7 @@
 3. Entrez dans le menu file editor et modifiez le fichier frigate.yml
     > Vous pouvez trouver le fichier frigate.yml en cliquant sur le dossier en haut à gauche
 
-![image](https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png)
+<img src="[img_link](https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png)"  width=50% height=50%>
 
 4. Modifiez l'adresse "host" et remplacez par l'adresse de votre controleur
 ``` python
