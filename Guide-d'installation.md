@@ -18,7 +18,8 @@
 
 ## Branchements et adresses IP
 1. Alimentez le contrôleur, les caméras ainsi que le chromecast avec leurs alimentations respectives.
-1. Raccordez le contrôleur au réseau avec un câble Ethernet.
+> Le controleur doit être branché électriquement sur la smartplug pour qu'elle puisse couper l'alimentation pour un redémarage à distance si besoin
+2. Raccordez le contrôleur au réseau avec un câble Ethernet.
     > Le contrôleur et les caméras obtiennent des adresses IP par le DHCP.
 1. Sur le DHCP, fixez les adresses IP (réservations) du contrôlleur, des caméras, ainsi que du chromecast
 1. Repérez et listez les adresses IP du contrôleur et les caméras dans le DHCP
@@ -72,40 +73,6 @@ cameras:
 
 1. Redémarrer le contrôleur 
 
-## Mise en place des différents composants
-
-
-### Mise en place du contrôleur
-- Câble réseau
-- s'assurer que le mini pc peut communiquer avec le WLAN des caméras
-- commentaire rapide sur le fait que les caméras et le contrôleur peuvent communiquer
-- smart plug = prise électrique intelligente permettant de rallumer le contrôleur à distance pour les maintenances et les
-
-1. Placez le contrôleur dans une armoire informatique.
-1. Raccordez le contrôleur au réseau avec un câble Ethernet.
-1. Alimentez le contrôleur avec son alimentation au travers de la smart-plug.
-1. Vérifiez que le contrôleur puisse communiquer avec le WLAN/WiFi des caméras.
-
-> Les caméras et le contrôleur communique au travers du WiFi.
-
-> Les smart-plug, prises électriques intelligentes, permettent de rallumer le contrôleur à distance pour les maintenances et dépannages.
-
-
-## Configuration réseau
-- Adressage IP des caméras. Elles ont pris du DHCP vu qu'on a déjà mis le SSID
-- Retrouver les adresses IP données par le DHCP
-- Tester les caméras (en plus pas urgent)
-- Adressage IP du contrôleur. Retrouver l'ip du controlleur
-- test de fonctionnement : se connecter a l'ip avec :8123
-
-1. Récupérez les adresses IP des caméras attribuées par le DHCP.
-    * Procédure ?
-1. Tester les caméras ? Avec le flux rstp (mp visible) ?
-1. Récupérez l'adresse IP du contrôleur.
-1. Testez la connexion au contrôleur avec le lien suivant https:\\ip_contrôleur:8123
-    * Screen d'une connexion réussie
-
-
 ## Configuration des caméras
 - partie manuel sur les caméras pour expliquer quels paramètres sont importants à mettre (config des cameras avec l'appli TAPO) (a déplacer car pour info s'ils veulent faire ça eux-meme ou refaire suite à un problème)
 - Reprendre depuis notre DOC interne
@@ -126,75 +93,39 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
 ### Paramètres 
 
 1.  Sélectionner camera# - Réglages - Paramètres caméra
-    
 1.  Caméra # - Version du firmware: Mettre à jour (~5 min)
-    
     *  Mise à jour automatique: off    
-
 1.  Fuseau horaire : UTC +1
-    
 1.  Inverser l’image: Off
-    
 1.  Etat de la LED : Off
-    
 1.  Alertes & détection
-    
     *  Détection de mouvement : On
-    
     *  AI Detection: Off
-    
     *  Notifications d’activité: Off
-    
     *  Notifications : Off
-    
     *  Alarme de la caméra: Off
-
 1.  Qualité vidéo : 360p (Paramètre plus disponible)
-    
 1.  Réglages avancés
-
     *  Mode Confidentiel: Off
-    
     *  Correction de la distorsion: Off
-    
     *  Enregistrement audio: off
-    
     *  Fréquence CPL: Auto
-    
     *  User: Morpheus - MP: 10 caractères
-   
         *  [https://www.motdepasse.xyz/](https://www.motdepasse.xyz/), /!\ pas de caractère spéciaux, Upper-Lower-Number
-    
-
     *  Paramètre d’affichage à l’écran
-    
         *  Afficher l’horodatage: Off (no internet acces, no time server)
-    
         *  Afficher le texte: On - Camera # (pas d’accent)
-    
         *  Afficher le logo : Off
-    
     *  Diagnostiques: Off
-    
-1.  Redémarrage automatique : Off (No time server)
-    
-1.  Redémarrer la caméra (~1 min)
+1. Redémarrage automatique : Off (No time server)
+2. Redémarrer la caméra (~1 min)
 
-
-
-## Configuration du contrôleur
-- changer l'adresse IP du contrôleur dans le module MQTT
-- Mise à jour IP des caméras sur frigate
-- Redémarrage
-
-
-
-
-# Finalisation de la configuration réseau
-## Blocage de l’accès internet des caméras
+## Finalisation de la configuration réseau
+### Blocage de l’accès internet des caméras
 Le système installé sur les caméras communique avec les serveurs de TAPO pour permettre l’accès à distance. Les images étant envoyées sur des serveurs distants contrôlés par TAPO, il est nécessaire d’isoler les caméras en leur coupant tout accès à internet pour assurer la protection de la vie privée. Bien qu’un “reverse engineering” du firmware des caméras soit possible afin d’éviter l’envoi des données, cette méthode n’étant pas légale, il a été décidé de bloquer simplement l’accès pour éviter l’envoi de données. Différentes solutions permettent selon votre infrastructure informatique de réaliser cette opération, le choix vous revient.
 
-# Fixation des caméras
+
+## Fixation des caméras
 Doivent être placée au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit
 ### Mise en place des caméras
 - Caméras déjà préconfigurées
@@ -214,4 +145,20 @@ Doivent être placée au dessus du lit, orientée vers la chambre pour faciliter
 > Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
 
 
+# Modification des zones de détection
+
+
 # Test de la solution
+
+- smart plug = prise électrique intelligente permettant de rallumer le contrôleur à distance pour les maintenances et les
+
+1. Placez le contrôleur dans une armoire informatique.
+1. Raccordez le contrôleur au réseau avec un câble Ethernet.
+1. Alimentez le contrôleur avec son alimentation au travers de la smart-plug.
+1. Vérifiez que le contrôleur puisse communiquer avec le WLAN/WiFi des caméras.
+
+> Les caméras et le contrôleur communique au travers du WiFi.
+
+> Les smart-plug, prises électriques intelligentes, permettent de rallumer le contrôleur à distance pour les maintenances et dépannages.
+
+
