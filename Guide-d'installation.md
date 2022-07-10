@@ -128,10 +128,12 @@ Les caméras doivent être placées au dessus du lit, orientée vers la chambre 
 ### Mise en place d'une prise avec bouton on / off
 Afin que les familles et les soignants puissent couper l'alimentation électrique de la caméra, l'installation d'une prise on/off est nécessaire. L'interrupteur peut être placé sur la tâble de nuit.
 Exemple de modèles utilisés : 
-[ Cliquez-ici pour suivre le lien sur le site d'Obi](https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-interrupteur-noir-5-prises-2-m/p/1282235)
+
+1. [ Cliquez-ici pour suivre le lien sur le site d'Obi](https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-interrupteur-noir-5-prises-2-m/p/1282235)
 ![image](https://user-images.githubusercontent.com/22891174/178144304-bd3c1418-d656-4432-a845-1533f6a3e4e3.png)
 
-[ Cliquez-ici pour suivre le lien sur le site my-store](https://www.my-store.ch/fr/multimedia/steffen/cables-deconomie-denergie/steffen-cable-deconomie-denergie-mouse-td-3x1mm2-2m-avec-interrupteur-a-bascule/p/19221273?utm_source=google&utm_medium=cpc&gclid=Cj0KCQjw8amWBhCYARIsADqZJoV9QBOEhKt2h00OCKMjDYAdrsr0su2ErXBCTdlhcqNlmxdRZ7VaXQQaAgVAEALw_wcB)
+
+2. [ Cliquez-ici pour suivre le lien sur le site my-store](https://www.my-store.ch/fr/multimedia/steffen/cables-deconomie-denergie/steffen-cable-deconomie-denergie-mouse-td-3x1mm2-2m-avec-interrupteur-a-bascule/p/19221273?utm_source=google&utm_medium=cpc&gclid=Cj0KCQjw8amWBhCYARIsADqZJoV9QBOEhKt2h00OCKMjDYAdrsr0su2ErXBCTdlhcqNlmxdRZ7VaXQQaAgVAEALw_wcB)
 ![image](https://user-images.githubusercontent.com/22891174/178145428-f09a24bd-2753-4be7-a418-e05bbbc05932.png)
 
 
