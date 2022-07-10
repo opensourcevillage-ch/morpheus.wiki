@@ -129,22 +129,14 @@ Les caméras doivent être placées au dessus du lit, orientée vers la chambre 
 Afin que les familles et les soignants puissent couper l'alimentation électrique de la caméra, l'installation d'une prise on/off est nécessaire. L'interrupteur peut être placé sur la tâble de nuit.
 Exemple de modèle utilisé : 
 ![image](https://user-images.githubusercontent.com/22891174/178144304-bd3c1418-d656-4432-a845-1533f6a3e4e3.png)
-https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-interrupteur-noir-5-prises-2-m/p/1282235
 
-### Mise en place des caméras
-- Caméras déjà préconfigurées
-- Fixer
-- Alimenter électriquement (petite info sur la mise en place de boutons pour on off manuellement)
-- Petite info sur les LEDs (pas activées etc)
+[ Cliquez-ici pour suivre le lien sur le site d'Obi](https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-interrupteur-noir-5-prises-2-m/p/1282235)
 
+### Fixation au mur 
 
-1. Fixez les caméras aux murs à l'aide des vises et des gabarits de montage.
-1. Raccordez les caméras avec leurs alimentations à un bloc muni d'un interrupteur.
-1. Configurer les zones de détection dans home-assistant
-
+1. Fixez les caméras aux murs à l'aide des visses et gabarits de montage.
+2. Raccordez les caméras avec leurs alimentations à la multiprise munie de l'interrupteur
 > Les caméras sont fournies préconfigurées. Dès l'allumage, la connexion au WiFi est automatique. Les adresses IP sont fournies par le DHCP. 
-
-> L'interrupteur permet de désactiver manuellement les caméras.
 
 > Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
 
@@ -164,5 +156,8 @@ https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-inter
 > Les caméras et le contrôleur communique au travers du WiFi.
 
 > Les smart-plug, prises électriques intelligentes, permettent de rallumer le contrôleur à distance pour les maintenances et dépannages.
+
+
+# Modification des heures de surveillance
 
 
