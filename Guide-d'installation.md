@@ -148,6 +148,8 @@ Exemple de modèles utilisés :
 
    > Les LED des caméras ont été désactivées. Elles n'indiquent pas l'état de fonctionnement.
 
+## Modification de la durée des alarmes
+La durée pendant laquelle la caméra est affichée lors d'une alarme peut être réglée sur le panneau Admin. Pour l'ouvrir cliquez sur Overview, puis choisissez l'onglet Admin. La durée en minute peut être modifiée sur cette page.
 
 ## Modification des zones de détection
 1. Dans le menu gauche cliquez sur Settings puis Add-ons puis Frigate. Enfin cliquez sur **Open Web UI** (voir capture ci-dessous)
