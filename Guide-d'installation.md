@@ -1,4 +1,4 @@
-À l’attention des utilisateurs
+À l’attention des installateurs du kit
 # Contact
 | **Courriel centralisé** | morpheus.veilles@gmail.com  |
 |-------------------------|-----------------------------|
