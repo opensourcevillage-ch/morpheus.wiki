@@ -1,4 +1,4 @@
-À l’attention des utilisateurs - Version du 27 mars 2022
+À l’attention des utilisateurs
 # Contact
 | **Courriel centralisé** | morpheus.veilles@gmail.com  |
 |-------------------------|-----------------------------|
