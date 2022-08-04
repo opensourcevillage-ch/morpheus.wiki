@@ -139,11 +139,10 @@ La durée pendant laquelle la caméra est affichée lors d'une alarme peut être
         - 338,233,32,233,0,360,411,360
 ```
 
-
-
-# Test de la solution
-w
-
-# Modification des heures de surveillance
-
+# Modifier la durée de l'alarme
+La caméra du patient en alarme s'affiche sur la page de l'utilisateur veille pendant une durée déterminée. Le règlage a été configuré sur 6 minutes mais peut être modifié.
+Il faut être connecté avec le compte administrateur pour pouvoir modifier ce règlage. 
+Menu de gauche : Aperçu
+Puis dans l'onglet admin s'affiche comme sur la capture ci-dessous :
+![Screenshot 2022-08-04 at 21 50 07](https://user-images.githubusercontent.com/22891174/182941222-f1fd7946-37e0-471d-9c08-a2d0d6862b71.png)
 
