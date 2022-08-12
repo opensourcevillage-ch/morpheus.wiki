@@ -65,7 +65,9 @@ cameras:
       height: 360
       fps: 3
 ```
-6. Redémarrer le contrôleur 
+6. Sauvergarder le fichiers 
+![image](https://user-images.githubusercontent.com/56079286/184421608-a276cca9-29cd-42d5-a508-e42d0d01eedf.png)
+et redémarrer le contrôleur 
 
 ## Configuration des caméras
 * les caméras envoyées dans le kit sont déjà configurées. Si besoin elles peuvent être reconfigurées par vos soins. [Cliquez-ici](https://github.com/opensourcevillage-ch/morpheus/wiki/Configuration-des-cam%C3%A9ras-Tapo-C100) pour voir comment procéder.
