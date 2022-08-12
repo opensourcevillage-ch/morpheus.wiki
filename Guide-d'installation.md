@@ -147,7 +147,6 @@ La caméra du patient en alarme s'affiche sur la page de l'utilisateur veille pe
 Il faut être connecté avec le compte administrateur pour pouvoir modifier ce règlage :
 Menu de gauche : Aperçu
 Puis dans l'onglet admin s'affiche comme sur la capture ci-dessous :
-<img src="https://user-images.githubusercontent.com/22891174/182945628-92aa0c41-c217-4128-bc86-f5b9609c021c.png"  width=60% height=60%>
-![Screenshot 2022-08-04 at 21 50 07](https://user-images.githubusercontent.com/22891174/182945628-92aa0c41-c217-4128-bc86-f5b9609c021c.png)
 
+> <img src="https://user-images.githubusercontent.com/22891174/182945628-92aa0c41-c217-4128-bc86-f5b9609c021c.png"  width=60% height=60%>
 
