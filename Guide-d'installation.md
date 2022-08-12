@@ -86,25 +86,20 @@ Le système installé sur les caméras communique avec les serveurs de TAPO pour
 ### Positionnement dans la chambre
 Les caméras doivent être placées au dessus du lit, orientée vers la chambre pour faciliter l'exclusion de la zone du lit. Cela permet d'éviter des détection de la personne dans son lit. Si la caméra était placée de l'autre côté de la chambre, la zone d'exclusion pourrait couper la zone de détection d'une personne entre la caméra et le lit.
 
-> L'exemple de placement, ci-dessous, permet de repérer une silhouette dans toute la chambre, tout en apercevant 
-  une partie du lit pour vérifier la présence du patient
-   <img src="https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png"  width=60% 
-   height=60%>
+> L'exemple de placement, ci-dessous, permet de repérer une silhouette dans toute la chambre, tout en apercevant une partie du lit pour vérifier la présence du patient <img src="https://user-images.githubusercontent.com/22891174/178144104-8a81cd2a-3075-42c8-ad3a-6ef14e38a972.png"  width=60% height=60%>
 
 ### Mise en place d'une prise avec bouton on / off
-Afin que les familles et les soignants puissent couper l'alimentation électrique de la caméra, l'installation d'une prise on/off est nécessaire. L'interrupteur peut être placé sur la tâble de nuit.
+Afin que les familles et les soignants puissent couper l'alimentation électrique de la caméra, l'installation d'une prise on/off est nécessaire. L'interrupteur peut être placé sur la table de nuit.
 Exemple de modèles utilisés : 
 
 1. [ Cliquez-ici pour suivre le lien sur le site d'Obi](https://www.obi.ch/fr/barres-multiprises/bloc-multiprises-safety-line-avec-interrupteur-noir-5-prises-2-m/p/1282235)
 
-     <img src="https://user-images.githubusercontent.com/22891174/178144304-bd3c1418-d656-4432-a845-1533f6a3e4e3.png"  width=60% 
-      height=60%>
+    > <img src="https://user-images.githubusercontent.com/22891174/178144304-bd3c1418-d656-4432-a845-1533f6a3e4e3.png"  width=60% height=60%>
 
 
 2. [ Cliquez-ici pour suivre le lien sur le site my-store](https://www.my-store.ch/fr/multimedia/steffen/cables-deconomie-denergie/steffen-cable-deconomie-denergie-mouse-td-3x1mm2-2m-avec-interrupteur-a-bascule/p/19221273?utm_source=google&utm_medium=cpc&gclid=Cj0KCQjw8amWBhCYARIsADqZJoV9QBOEhKt2h00OCKMjDYAdrsr0su2ErXBCTdlhcqNlmxdRZ7VaXQQaAgVAEALw_wcB)
 
-     <img src="https://user-images.githubusercontent.com/22891174/178145428-f09a24bd-2753-4be7-a418-e05bbbc05932.png"  width=60% 
-      height=60%>
+    > <img src="https://user-images.githubusercontent.com/22891174/178145428-f09a24bd-2753-4be7-a418-e05bbbc05932.png"  width=60% height=60%>
 
 ### Fixation au mur 
 
@@ -123,12 +118,13 @@ La durée pendant laquelle la caméra est affichée lors d'une alarme peut être
     > Ne cochez pas "show in side bar", cela permettrait à l'utilisateur veilles d'accéder à Frigate et de voir les caméras même lorsqu'aucune alerte n'est levée.
 2. Cliquez la caméra sur laquelle vous voulez régler les zones
 3. En haut à droite de l'image, cliquez sur Debug (voir capture d'écran ci-dessous)
-    > ![image](https://user-images.githubusercontent.com/22891174/178149326-7cb43f97-7393-4dc2-a724-7b9c2bf84149.png)
+    > <img src="https://user-images.githubusercontent.com/22891174/178149326-7cb43f97-7393-4dc2-a724-7b9c2bf84149.png"  width=60% 
+       height=60%>
 4. En dessous de l'image, cliquez sur "show options" puis "mask & Zone creator"
 5. A droite de "Motion Mask" cliquez sur "add" et cliquez dans les 4 coins de la zone du lit 
-    > ![image](https://user-images.githubusercontent.com/22891174/178149387-8355bc9c-741c-4595-bb68-a85e941fa1c8.png)
-    > il faut régler la zone proche du bord par lequel le patient se lève afin d'assurer une bonne détection lorsque le patient est au bord du lit
-6. Après avoir terminé le rectangle du lit, cliquer sur "copy" (à gauche du bouton "add"
+    > <img src="https://user-images.githubusercontent.com/22891174/178149387-8355bc9c-741c-4595-bb68-a85e941fa1c8.png"  width=60% height=60%>
+    > Il faut régler la zone proche du bord par lequel le patient se lève afin d'assurer une bonne détection lorsque le patient est au bord du lit.
+6. Après avoir terminé le rectangle du lit, cliquer sur "copy" (à gauche du bouton "add")
 7. Il faut maintenant coller dans le fichier de configuration de la caméra : Menu de gauche / File Editor puis coller après la caméra, au même niveau que detect comme ci-dessous :
 ``` python
   Camera1:
@@ -151,6 +147,7 @@ La caméra du patient en alarme s'affiche sur la page de l'utilisateur veille pe
 Il faut être connecté avec le compte administrateur pour pouvoir modifier ce règlage :
 Menu de gauche : Aperçu
 Puis dans l'onglet admin s'affiche comme sur la capture ci-dessous :
+<img src="https://user-images.githubusercontent.com/22891174/182945628-92aa0c41-c217-4128-bc86-f5b9609c021c.png"  width=60% height=60%>
 ![Screenshot 2022-08-04 at 21 50 07](https://user-images.githubusercontent.com/22891174/182945628-92aa0c41-c217-4128-bc86-f5b9609c021c.png)
 
 
