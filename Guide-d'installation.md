@@ -122,7 +122,8 @@ La durée pendant laquelle la caméra est affichée lors d'une alarme peut être
        height=60%>
 4. En dessous de l'image, cliquez sur "show options" puis "mask & Zone creator"
 5. A droite de "Motion Mask" cliquez sur "add" et cliquez dans les 4 coins de la zone du lit 
-    > <img src="https://user-images.githubusercontent.com/22891174/178149387-8355bc9c-741c-4595-bb68-a85e941fa1c8.png"  width=60% height=60%>
+    > <img src="https://user-images.githubusercontent.com/22891174/178149387-8355bc9c-741c-4595-bb68-a85e941fa1c8.png"  width=60% 
+    > height=60%>
     > Il faut régler la zone proche du bord par lequel le patient se lève afin d'assurer une bonne détection lorsque le patient est au bord du lit.
 6. Après avoir terminé le rectangle du lit, cliquer sur "copy" (à gauche du bouton "add")
 7. Il faut maintenant coller dans le fichier de configuration de la caméra : Menu de gauche / File Editor puis coller après la caméra, au même niveau que detect comme ci-dessous :
