@@ -74,8 +74,8 @@ cameras:
 ## Configuration des caméras
 Les caméras envoyées dans le kit sont déjà configurées.
 
-    > Si besoin elles peuvent être reconfigurées par vos soins. 
-    > [Cliquez-ici](https://github.com/opensourcevillage-ch/morpheus/wiki/Configuration-des-cam%C3%A9ras-Tapo-C100) pour voir comment procéder.
+> Si besoin elles peuvent être reconfigurées par vos soins. 
+> [Cliquez-ici](https://github.com/opensourcevillage-ch/morpheus/wiki/Configuration-des-cam%C3%A9ras-Tapo-C100) pour voir comment procéder.
 
 ## Finalisation de la configuration réseau
 ### Blocage de l’accès internet des caméras
