@@ -116,6 +116,7 @@ La durée pendant laquelle la caméra est affichée lors d'une alarme peut être
 1. Dans le menu gauche cliquez sur Settings puis Add-ons puis Frigate. Enfin cliquez sur **Open Web UI** (voir capture ci-dessous)
     > <img src="https://user-images.githubusercontent.com/22891174/178161638-cbd4894d-e19f-4377-aa8a-5ed61e148323.png"  width=60% 
        height=60%>
+    > 
     > Ne cochez pas "show in side bar", cela permettrait à l'utilisateur veilles d'accéder à Frigate et de voir les caméras même lorsqu'aucune alerte n'est levée.
 2. Cliquez la caméra sur laquelle vous voulez régler les zones
 3. En haut à droite de l'image, cliquez sur Debug (voir capture d'écran ci-dessous)
