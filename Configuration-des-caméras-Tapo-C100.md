@@ -35,7 +35,7 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
         *  [https://www.motdepasse.xyz/](https://www.motdepasse.xyz/), /!\ pas de caractère spéciaux, Upper-Lower-Number
     *  Paramètre d’affichage à l’écran
         *  Afficher l’horodatage: Off (no internet acces, no time server)
-        *  Afficher le texte: On - Camera # (pas d’accent)
+        *  Afficher le texte: Off - Camera # (pas d’accent)
         *  Afficher le logo : Off
     *  Diagnostiques: Off
 1. Redémarrage automatique : Off (No time server)
