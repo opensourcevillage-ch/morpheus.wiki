@@ -72,7 +72,7 @@ cameras:
     > <img src="https://user-images.githubusercontent.com/56079286/184421608-a276cca9-29cd-42d5-a508-e42d0d01eedf.png"  width=60% height=60%>
 
 ## Configuration des caméras
-1.Les caméras envoyées dans le kit sont déjà configurées.
+1. Les caméras envoyées dans le kit sont déjà configurées.
     > Si besoin elles peuvent être reconfigurées par vos soins. [Cliquez-ici](https://github.com/opensourcevillage-ch/morpheus/wiki/Configuration-des-cam%C3%A9ras-Tapo-C100) pour voir comment procéder.
 
 ## Finalisation de la configuration réseau
