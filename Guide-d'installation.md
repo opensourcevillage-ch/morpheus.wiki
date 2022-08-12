@@ -52,7 +52,7 @@ mqtt:
 
 5. Modifiez les adresses ip des caméras dans le fichier frigate.yaml
 
-    > ``` python
+``` python
 cameras:
   Camera1:
     ffmpeg:
