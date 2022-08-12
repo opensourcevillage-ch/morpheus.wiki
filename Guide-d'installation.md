@@ -52,7 +52,7 @@ mqtt:
 
 5. Modifiez les adresses ip des caméras dans le fichier frigate.yaml
 
-``` python
+    > ``` python
 cameras:
   Camera1:
     ffmpeg:
@@ -68,14 +68,14 @@ cameras:
 6. Sauvegardez le fichiers  <img src="https://user-images.githubusercontent.com/56079286/184421608-a276cca9-29cd-42d5-a508-e42d0d01eedf.png"  width=5% height=5%>
 
 7. Redémarrez le contrôleur
-> Paramètres (au fond de la barre de défilement des menus) --> Système (descendre la bar de défilement) --> Redémarrer en haut à droite
-> <img src="https://user-images.githubusercontent.com/56079286/184421608-a276cca9-29cd-42d5-a508-e42d0d01eedf.png"  width=60% height=60%>
+    > Paramètres (au fond de la barre de défilement des menus) --> Système (descendre la bar de défilement) --> Redémarrer en haut à droite
+    > <img src="https://user-images.githubusercontent.com/56079286/184421608-a276cca9-29cd-42d5-a508-e42d0d01eedf.png"  width=60% height=60%>
 
 ## Configuration des caméras
 Les caméras envoyées dans le kit sont déjà configurées.
 
-> Si besoin elles peuvent être reconfigurées par vos soins. 
-> [Cliquez-ici](https://github.com/opensourcevillage-ch/morpheus/wiki/Configuration-des-cam%C3%A9ras-Tapo-C100) pour voir comment procéder.
+    > Si besoin elles peuvent être reconfigurées par vos soins. 
+    > [Cliquez-ici](https://github.com/opensourcevillage-ch/morpheus/wiki/Configuration-des-cam%C3%A9ras-Tapo-C100) pour voir comment procéder.
 
 ## Finalisation de la configuration réseau
 ### Blocage de l’accès internet des caméras
