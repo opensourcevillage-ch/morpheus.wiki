@@ -154,3 +154,9 @@ Puis dans l'onglet admin s'affiche comme sur la capture ci-dessous :
 
 > <img src="https://user-images.githubusercontent.com/22891174/182945628-92aa0c41-c217-4128-bc86-f5b9609c021c.png"  width=60% height=60%>
 
+# Mise en place du Chromecast
+Pour installer le chromecast, qui a déjà été configuré pour se connecter à votre WIFI, il suffit de le brancher électriquement, puis de le raccorder à un écran (non fourni dans le kit) en le branchant dans le port HDMI de l'écran.
+
+
+# Recevoir les notifications sur un appareil mobile (téléphone IOS Android ou tablette)
+
