@@ -160,3 +160,5 @@ Pour installer le chromecast, qui a déjà été configuré pour se connecter à
 
 # Recevoir les notifications sur un appareil mobile (téléphone IOS Android ou tablette)
 
+ENLEVER SMART PLUG DOC
+
