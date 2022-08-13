@@ -83,6 +83,8 @@ Le système installé sur les caméras communique avec les serveurs de TAPO pour
 
 ## Fixation des caméras
 
+Avant de fixer les caméras, il est nécessaire de tester la solution. Alimentez toutes les caméras et assurez vous de voir les alertes dans home assistant.
+
 ### Mise en place d'une prise avec bouton on / off
 Afin que les familles et les soignants puissent couper l'alimentation électrique de la caméra, l'installation d'une prise on/off est nécessaire. L'interrupteur peut être placé sur la table de nuit.
 Exemple de modèles utilisés : 
