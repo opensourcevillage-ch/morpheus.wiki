@@ -28,7 +28,6 @@ En cas de problème lors de l’installation, les personnes de contact pourront 
 * D’un contrôleur  (mini PC avec alimentation)
 * De caméras (TAPO C100, avec alimentation, visses de fixation et gabarit de montage)
 * D’un chromecast permettant d’afficher sur un écran les images en cas d’alarme (avec alimentation)
-* D’une “smart plug” : prise électrique intelligente permettant d’allumer / éteindre électriquement le contrôleur en cas de problème pour effectuer un hard reboot si indisponibilité du contrôleur.
 
 ## Matériel nécessaire non compris dans le kit
 * Écran permettant d’afficher les images du chromecast lors d’une alarme.
