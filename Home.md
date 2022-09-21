@@ -1,5 +1,8 @@
 # Bienvenue sur le Wiki de Morpheus.
 
+![morpheus](https://user-images.githubusercontent.com/22891174/191594756-217eacdd-8e01-46bb-bc79-fbfbae607e46.jpg)
+
+
 Pour accéder à la documentation d'installation : [Cliquez-ici - Guide d'installation](https://github.com/opensourcevillage-ch/morpheus/wiki/Guide-d'installation)
 
 Pour accéder au mode d'emploi : [Cliquez-ici - Mode d'emploi](https://github.com/opensourcevillage-ch/morpheus/wiki/Mode-d'emploi)
