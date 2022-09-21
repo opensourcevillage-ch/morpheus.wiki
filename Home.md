@@ -30,8 +30,7 @@ Basé sur le logiciel libre de droit le plus utilisé en matière de domotique :
 Les flux vidéo sont cryptés et circulent sur un sous réseau sécurisé. Dans aucun cas, les images ne quittent le bâtiment. En effet, la reconnaissance d'image est effectuée à l'interne sur le contrôleur et les caméras n'ont pas d'accès à internet. Ni les caméras, ni le contrôleur n'enregistrent des images.
 
 # Présentation du kit de base Morpheus Veilles
-## Schéma réseau du kit
-![image](https://user-images.githubusercontent.com/56079286/178107200-4ff1c25f-2f32-4782-ad9e-1a4424475dc3.png)
+
 
 
 ## Matériel dans le kit
