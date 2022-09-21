@@ -37,7 +37,7 @@
     
 ## Configuration de home assistant
 
-1. Accédez à Home Assistant à travers un navigateur web avec le lien suivant http://ip_controleur:8123
+1. Accédez à Home Assistant à travers un navigateur web avec le lien suivant http://ip_controleur:8123 (si vous ne conaissez pas l'adresse ip à remplacer (ip_controleur) vous pouvez essayer l'adresse suivante : http://homeassistant.local:8123 qui devrait répondre via la résolution DNS)
 2. Connectez-vous à home-assistant avec l'utilisateur administrateur reçu par mail
 
 3. Entrez dans le menu file editor et modifiez le fichier frigate.yml
