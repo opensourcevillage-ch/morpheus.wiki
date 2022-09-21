@@ -45,12 +45,12 @@
     > <img src="https://user-images.githubusercontent.com/22891174/178143419-8e24c13b-4cfa-46c6-bf6a-97c57e8f660b.png"  width=60% 
        height=60%>
 
-4. Modifiez l'adresse "host" et remplacez par l'adresse de votre controleur
+4. Modifiez l'adresse "host" et remplacez par l'adresse de votre controleur **(l'adresse 192.168.1.102 sert d'exemple, remplacez par l'adresse IP de votre contrôleur)**
 ``` python
 mqtt:
   host: 192.168.1.102 
 ```
-**(L'adresse 192.168.1.102 sert d'exemple, remplacez par l'adresse IP de votre contrôleur)**
+
 
 5. Modifiez les adresses ip des caméras dans le fichier frigate.yaml
 
