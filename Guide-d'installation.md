@@ -9,11 +9,12 @@
 ## Étapes
 1. Branchements et adresses IP
 2. Configuration de home assistant
-3. Configuration des caméras
-4. Finalisation de la configuration réseau
-5. Fixation des caméras
-6. Modifier les zones de détection
-7. Test de la solution
+3. Reconfigurer le MQTT
+4. Configuration des caméras
+5. Finalisation de la configuration réseau
+6. Fixation des caméras
+7. Modifier les zones de détection
+8. Test de la solution
 
 
 ## Branchements et adresses IP
@@ -71,7 +72,7 @@ cameras:
     > Paramètres (au fond de la barre de défilement des menus) --> Système (descendre la bar de défilement) --> Redémarrer en haut à droite
     > <img src="https://user-images.githubusercontent.com/56079286/184421608-a276cca9-29cd-42d5-a508-e42d0d01eedf.png"  width=60% height=60%>
 
-## Reconf
+## Reconfigurer le MQTT
 ![Screenshot 2022-09-21 at 18 32 05](https://user-images.githubusercontent.com/22891174/191563422-54747de2-5d94-471b-ae24-1b44a0b27337.png)
 iguration du MQTT
 Afin de faire fonctionner le module MQTT qui transmets les alertes de Frigate à HomeAssistant, il est nécessaire de le reconfigurer.
@@ -90,6 +91,8 @@ Vous pouvez ensuite entrer le nom d'utilisateur et mot de passe MQTT transmis da
 
 Cette page s'affiche, ne changez pas les paramètres, défiler la page et cliquer sur suivant : 
 ![Screenshot 2022-09-21 at 18 51 32](https://user-images.githubusercontent.com/22891174/191565361-e45f9b6d-c195-460d-bfae-ce7dbb02b7cf.png)
+
+
 
 
 
