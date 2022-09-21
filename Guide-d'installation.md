@@ -5,6 +5,9 @@
 | Marius Weiler           | +41 79 751 84 52            |
 | Guillaume Dubuis        | +41 78 889 51 03            |
 
+## Schéma de principe du kit
+![image](https://user-images.githubusercontent.com/56079286/178107200-4ff1c25f-2f32-4782-ad9e-1a4424475dc3.png)
+
 # Installation du kit
 ## Étapes
 1. Branchements et adresses IP
@@ -107,7 +110,6 @@ Les caméras envoyées dans le kit sont déjà configurées.
 Le système installé sur les caméras communique avec les serveurs de TAPO pour permettre l’accès à distance. Les images étant envoyées sur des serveurs distants contrôlés par TAPO, il est nécessaire d’isoler les caméras en leur coupant tout accès à internet pour assurer la protection de la vie privée. Différentes solutions permettent selon votre infrastructure informatique de réaliser cette opération.
 
 ## Fixation des caméras
-
 Avant de fixer les caméras, il est nécessaire de tester la solution. Alimentez toutes les caméras et assurez vous de voir les alertes dans home assistant.
 
 ### Mise en place d'une prise avec bouton on / off
