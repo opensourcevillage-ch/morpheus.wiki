@@ -52,7 +52,7 @@ mqtt:
 ```
 
 
-5. Modifiez les adresses ip des caméras dans le fichier frigate.yaml
+5. Modifiez les adresses ip des caméras dans le fichier frigate.yaml (les caractères *** représentes le nom d'utilisateur et mot de passe déjà pré-configuré pour vous, il suffit de remplacer 192.168.1.103 par l'adresse IP de votre première caméra, puis de faire la même chose plus bas pour les suivantes. Il ne faut rien changer d'autre --> il doit y avoir @ avant l'adresse IP (sans espace) puis l'adresse IP puis  :554/stream (sans espace entre deux)
 
 ``` python
 cameras:
