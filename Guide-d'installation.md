@@ -50,7 +50,7 @@
 mqtt:
   host: 192.168.1.102 
 ```
-(L'adresse 192.168.1.102 sert d'exemple, remplacez par l'adresse IP de votre contrôleur)
+**(L'adresse 192.168.1.102 sert d'exemple, remplacez par l'adresse IP de votre contrôleur)**
 
 5. Modifiez les adresses ip des caméras dans le fichier frigate.yaml
 
