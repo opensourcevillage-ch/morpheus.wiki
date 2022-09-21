@@ -71,6 +71,24 @@ cameras:
     > Paramètres (au fond de la barre de défilement des menus) --> Système (descendre la bar de défilement) --> Redémarrer en haut à droite
     > <img src="https://user-images.githubusercontent.com/56079286/184421608-a276cca9-29cd-42d5-a508-e42d0d01eedf.png"  width=60% height=60%>
 
+## Reconf
+![Screenshot 2022-09-21 at 18 32 05](https://user-images.githubusercontent.com/22891174/191563422-54747de2-5d94-471b-ae24-1b44a0b27337.png)
+iguration du MQTT
+Afin de faire fonctionner le module MQTT qui transmets les alertes de Frigate à HomeAssistant, il est nécessaire de le reconfigurer.
+
+Pour ce faire, cliquer sur Paramètres, puis cliquer sur Appareils et services
+![Screenshot 2022-09-21 at 18 28 47](https://user-images.githubusercontent.com/22891174/191563112-6cdc29c0-955a-4faf-ba7e-ff2baf693639.png)
+
+Ensuite, cliquer sur Configurer, dans le module Mosquitto broker
+![Screenshot 2022-09-21 at 18 32 05](https://user-images.githubusercontent.com/22891174/191563525-a2949f02-2a74-480e-b0e4-e084c2551a35.png)
+
+Cliquer ensuite sur RE-CONFIGURE MQTT en dessous de MQTT settings
+![Screenshot 2022-09-21 at 18 47 36](https://user-images.githubusercontent.com/22891174/191564112-8d7de46f-dda5-482b-acd0-804cfa57f9c5.png)
+
+Vous pouvez ensuite entrer le nom d'utilisateur et mot de passe MQTT transmis dans le fichier de mot de passe : 
+![Screenshot 2022-09-21 at 18 49 46](https://user-images.githubusercontent.com/22891174/191564985-e2ac562e-cc75-4e0d-ad48-2ec1fc4c7fde.png)
+
+
 ## Configuration des caméras
 Les caméras envoyées dans le kit sont déjà configurées.
 
