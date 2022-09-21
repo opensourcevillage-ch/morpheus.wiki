@@ -74,7 +74,7 @@ cameras:
 
 ## Reconfigurer le MQTT
 ![Screenshot 2022-09-21 at 18 32 05](https://user-images.githubusercontent.com/22891174/191563422-54747de2-5d94-471b-ae24-1b44a0b27337.png)
-iguration du MQTT
+
 Afin de faire fonctionner le module MQTT qui transmets les alertes de Frigate à HomeAssistant, il est nécessaire de le reconfigurer.
 
 Pour ce faire, cliquer sur Paramètres, puis cliquer sur Appareils et services
