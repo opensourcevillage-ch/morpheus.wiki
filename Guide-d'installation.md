@@ -71,7 +71,8 @@ cameras:
 
 7. Redémarrez le contrôleur
     > Paramètres (au fond de la barre de défilement des menus) --> Système (descendre la bar de défilement) --> Redémarrer en haut à droite
-    > <img src="https://user-images.githubusercontent.com/56079286/184421608-a276cca9-29cd-42d5-a508-e42d0d01eedf.png"  width=60% height=60%>
+    > ![Screenshot 2022-09-21 at 19 11 16](https://user-images.githubusercontent.com/22891174/191568565-81e7d47c-0cc7-4842-bcbd-44fa21bacebb.png)
+
 
 ## Reconfigurer le MQTT
 ![Screenshot 2022-09-21 at 18 32 05](https://user-images.githubusercontent.com/22891174/191563422-54747de2-5d94-471b-ae24-1b44a0b27337.png)
