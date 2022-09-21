@@ -24,11 +24,10 @@ Conçu pour répondre aux besoins des EMS et CAT de l’association ARPEGE, cet 
 Basé sur le logiciel libre de droit le plus utilisé en matière de domotique : Home Assistant, Morpheus Veille conjugue efficacité, autonomie et simplicité d’utilisation de manière à accompagner les nuits des veilleurs. Les modules d'extension frigate nvr permettant la reconnaissance d’une silhouette via machine learning, ainsi que l’intégration "home assistant frigate" permettant l’affichage d'une caméra lors d'un évènement, sont également utilisés. Ces logiciels libres de droit sont développés par une communauté de developeurs et sont mis à disposition sans licence.
 
 # Sécurité des données
-Les flux vidéo sont cryptés et circulent sur un sous réseau sécurisé. Dans aucun cas, les images ne quittent le bâtiments. En effet, la reconnaissance d'image est faite en interne sur le contrôle. De plus, les caméras n'ont pas d'accès à internet. Ni les camérsas, ni le contrôleur n'enregistre des images.  
+Les flux vidéo sont cryptés et circulent sur un sous réseau sécurisé. Dans aucun cas, les images ne quittent le bâtiment. En effet, la reconnaissance d'image est effectuée à l'interne sur le contrôleur et les caméras n'ont pas d'accès à internet. Ni les caméras, ni le contrôleur n'enregistrent des images.
 
 # Présentation du kit de base Morpheus Veilles
 ## Schéma réseau du kit
-<<todo : schéma réseau >>
 ![image](https://user-images.githubusercontent.com/56079286/178107200-4ff1c25f-2f32-4782-ad9e-1a4424475dc3.png)
 
 
