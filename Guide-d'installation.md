@@ -89,12 +89,10 @@ Cliquer ensuite sur RE-CONFIGURE MQTT en dessous de MQTT settings
 Vous pouvez ensuite entrer le nom d'utilisateur et mot de passe MQTT transmis dans le fichier de mot de passe (si une erreur apparaît au premier clic sur suivant, réessayer) : 
 ![Screenshot 2022-09-21 at 18 49 46](https://user-images.githubusercontent.com/22891174/191564985-e2ac562e-cc75-4e0d-ad48-2ec1fc4c7fde.png)
 
-Cette page s'affiche, ne changez pas les paramètres, défiler la page et cliquer sur suivant : 
+Cette page s'affiche, ne changez pas les paramètres, défiler la page et cliquer sur soumettre : 
 ![Screenshot 2022-09-21 at 18 51 32](https://user-images.githubusercontent.com/22891174/191565361-e45f9b6d-c195-460d-bfae-ce7dbb02b7cf.png)
 
-
-
-
+Un message de succès s'affiche, le MQTT a été reconfiguré avec succès
 
 ## Configuration des caméras
 Les caméras envoyées dans le kit sont déjà configurées.
