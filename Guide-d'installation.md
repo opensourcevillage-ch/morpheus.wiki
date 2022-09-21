@@ -184,6 +184,5 @@ Pour installer le chromecast, qui a déjà été configuré pour se connecter à
 
 
 # Recevoir les notifications sur un appareil mobile (téléphone IOS Android ou tablette)
-
-ENLEVER SMART PLUG DOC
+Afin de recevoir les notifications, il suffit de télécharger l'application HomeAssistant (disponible sur l'apple store et l'android store), de connecter l'appareil au WIFI puis de configurer l'application (entrer l'adresse du contrôleur, se connecter avec l'utilisateur veille (voir liste des mots de passe envoyée par mail).
 
