@@ -1,8 +1,8 @@
 Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo disponible sur le [Play Store](https://www.frandroid.com/wp-content/plugins/humanoid-apps/url.php?app=1175231&store=google) et sur l'[App Store](https://www.frandroid.com/wp-content/plugins/humanoid-apps/url.php?app=1175231&store=ios). Il est nécessaire de créer un compte et de s'y connecter.
 
-### Ajouter des caméras
+## Ajouter des caméras
 
-1.  Ouvrir l'application (TP-Link)) Tapo et se connecter.
+1.  Ouvrir l'application (TP-Link) Tapo et se connecter.
 1.  Alimenter la caméra
      >  **Réinitialisation** : Lorsque la caméra est sous tension, appuyez sur le bouton Reset et maintenez-le enfoncé pendant au moins 5 secondes jusqu'à ce que la LED clignote en rouge. La caméra se réinitialise et redémarre. 
 1.  Ajouter un appareil (en haut à gauche)
@@ -12,15 +12,15 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
     1. Entrer le réseau Wi-Fi du site (réservé aux caméras) et saisir le mot de passe réseau
     1. Nommer la caméra : camera#  (# numéro de la caméra, pas d'accent)
     1. Définir l’emplacement : Chambre
-    1. Ignorez les propositions de services Cloud
+    1. Ignorer les propositions de services Cloud
 
-### Paramètres 
+## Configuration des paramètres 
 
 1.  Cliquer sur la camera# et accéder au réglages
-1.  Accéder à la camera2, puis accéder à la version du firmware
+1.  Accéder à la camera#, puis accéder à la version du firmware
     * Mise à jour automatique: off
-    * Sauvegarder (en haut à droite)
-    * Mettre à jour (au fond, ~5 minutes)
+    * Sauvegarder (en haut à droite de l'écran)
+    * Mettre à jour (au fond de la page, dure environ 5 minutes)
     * Vérifier la mise à jour
 1.  Revenir aux Paramètres Caméra
 1.  Icône & Emplacement : Chambre   
@@ -32,24 +32,24 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
     *  AI Detection: Off
     *  Notifications d’activité: Off
     *  Notifications : Off
-    *  Alarme de la caméra: Off
-1.  Carte microSD: Pas de carte microSD
+    *  Alarme de la caméra : Off
+1.  Carte microSD : Pas de carte microSD
 1.  Qualité vidéo : 360p
-    * Sélectionner et Sauvegarder (en haut à droite) 
+    * Sélectionner et Sauvegarder (en haut à droite de l'écran) 
 1.  Réglages avancés
-    *  Mode Confidentiel: Off
-    *  Correction de la distorsion: Off
-    *  Enregistrement audio: off
-    > Valider Je n'ai pas besoin d'audio
-    *  Fréquence CPL: Auto
+    *  Mode Confidentiel : Off
+    *  Correction de la distorsion : Off
+    *  Enregistrement audio : off
+     > Valider : Je n'ai pas besoin d'audio
+    *  Fréquence CPL : Auto
     *  Compte de la caméra
-         * Nom d'utilisateur: Morpheus
-         * Mot de passe: *******
+         * Nom d'utilisateur : Morpheus
+         * Mot de passe : *******
          >  [https://www.motdepasse.xyz/](https://www.motdepasse.xyz/), /!\ pas de caractère spéciaux, Upper-Lower-Number
     *  Paramètre d’affichage à l’écran
-        *  Afficher l’horodatage: Off (car pas de connexion internet pour le serveur de temps)
-        *  Afficher le texte: Off (pas d’accent)
+        *  Afficher l’horodatage : Off (car pas de connexion internet pour le serveur de temps)
+        *  Afficher le texte : Off (pas d’accent)
         *  Afficher le logo : Off
-    *  Diagnostiques: Off
+    *  Diagnostiques : Off
 1. Redémarrage automatique : Off (car pas de serveur de temps)
-2. Redémarrer la caméra (~1 min)
+1. Redémarrer la caméra (~1 min)
