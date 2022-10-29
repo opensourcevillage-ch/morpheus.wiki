@@ -24,8 +24,8 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
 
 1.  Cliquer sur la camera# et accéder au réglages
     <p align="center">
-      <img src="https://user-images.githubusercontent.com/56079286/198826740-23d1b32a-11c1-447b-a477-70e571ebc2d8.png"  width=25% 
-      height=25%>
+      <img src="https://user-images.githubusercontent.com/56079286/198826740-23d1b32a-11c1-447b-a477-70e571ebc2d8.png"  width=26% 
+      height=26%>
       <img src="https://user-images.githubusercontent.com/56079286/198826748-35b86a41-d86b-4d91-ba3a-91f4f7eca20b.png"  width=30% 
       height=30%>
     </p>
