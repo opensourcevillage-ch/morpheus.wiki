@@ -23,12 +23,32 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
 ## Configuration des paramètres 
 
 1.  Cliquer sur la camera# et accéder au réglages
+    <p align="center">
+      <img src="https://user-images.githubusercontent.com/56079286/198826740-23d1b32a-11c1-447b-a477-70e571ebc2d8.png"  width=30% 
+      height=30%>
+      <img src="https://user-images.githubusercontent.com/56079286/198826748-35b86a41-d86b-4d91-ba3a-91f4f7eca20b.png"  width=30% 
+      height=30%>
+    </p>
 1.  Accéder à la camera#, puis accéder à la version du firmware
+        <p align="center">
+            <img src="https://user-images.githubusercontent.com/56079286/198826842-61862743-30e8-4684-84e5-bd21310fd42e.png"  width=30% 
+             height=30%>
+            <img src="https://user-images.githubusercontent.com/56079286/198826850-979d52fb-20a1-4977-b873-3446597fccfe.png"  width=30% 
+            height=30%>
+        </p>
     1. Mise à jour automatique: off
     1. Sauvegarder (en haut à droite de l'écran)
     1. Mettre à jour (au fond de la page, dure environ 5 minutes)
     1. Vérifier la mise à jour
+        <p align="center">
+            <img src="https://user-images.githubusercontent.com/56079286/198826898-ab64352a-e0a6-4e07-90e9-52edbf6f83c1.png"  width=30% 
+             height=30%>
+        </p>
 1.  Revenir aux Paramètres Caméra
+        <p align="center">
+            <img src="https://user-images.githubusercontent.com/56079286/198826927-d7f3fe42-8bf7-40c9-b4ce-5c9180c9dc2c.png"  width=30% 
+             height=30%>
+        </p>
 1.  Icône & Emplacement : Chambre   
 1.  Fuseau horaire : UTC +1
 1.  Inverser l’image: Off
@@ -52,8 +72,14 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
          * Nom d'utilisateur : Morpheus
          * Mot de passe : *******
          > Le mot de passe est fournit par Morpheus Veille.
-         > En cas d'installation sans Morpheus Veille, le mot de passe peut être générer avec [https://www.motdepasse.xyz/](https://www.motdepasse.xyz/). Il ne doit pas contenir de caractères spéciaux, seulement des majusculse, minuscules et des nombres (Upper-Lower-Number)
-
+         > En cas d'installation sans Morpheus Veille, le mot de passe peut être générer avec [https://www.motdepasse.xyz/] 
+           (https://www.motdepasse.xyz/). Il ne doit pas contenir de caractères spéciaux, seulement des majusculse, minuscules et des 
+            nombres (Upper-Lower-Number)
+         * Sauvegarder
+            <p align="center">
+                <img src="https://user-images.githubusercontent.com/56079286/198827031-e28368ce-6869-4623-8fa5-cbbe2999509c.png"  width=30% 
+                 height=30%>
+            </p>
     1.  Paramètre d’affichage à l’écran
         *  Afficher l’horodatage : Off (car pas de connexion internet pour le serveur de temps)
         *  Afficher le texte : Off (pas d’accent)
@@ -61,3 +87,7 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
     1.  Diagnostiques : Off
 1. Redémarrage automatique : Off (car pas de serveur de temps)
 1. Redémarrer la caméra (~1 min)
+        <p align="center">
+            <img src="https://user-images.githubusercontent.com/56079286/198826973-6f79885a-c040-44e1-afe1-ce0f92237621.png"  width=30% 
+             height=30%>
+        </p>
