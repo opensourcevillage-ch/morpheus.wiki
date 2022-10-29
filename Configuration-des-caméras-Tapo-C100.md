@@ -40,12 +40,14 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
     *  Mode Confidentiel : Off
     *  Correction de la distorsion : Off
     *  Enregistrement audio : off
-     > Valider : Je n'ai pas besoin d'audio
+        > Valider : Je n'ai pas besoin d'audio
     *  Fréquence CPL : Auto
     *  Compte de la caméra
          * Nom d'utilisateur : Morpheus
          * Mot de passe : *******
-         >  [https://www.motdepasse.xyz/](https://www.motdepasse.xyz/), /!\ pas de caractère spéciaux, Upper-Lower-Number
+         > Le mot de passe est fournit par Morpheus Veille.
+         > En cas d'installation sans morpheus veille, le mot de passe peut être générer avec [https://www.motdepasse.xyz/](https://www.motdepasse.xyz/). Il ne doit pas contenir de caractères spéciaux, seulement des majusculse, minuscules et des nombres (Upper-Lower-Number)
+
     *  Paramètre d’affichage à l’écran
         *  Afficher l’horodatage : Off (car pas de connexion internet pour le serveur de temps)
         *  Afficher le texte : Off (pas d’accent)
