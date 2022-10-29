@@ -31,8 +31,8 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
     </p>
 1.  Accéder à la camera#, puis accéder à la version du firmware
         <p align="center">
-            <img src="https://user-images.githubusercontent.com/56079286/198826842-61862743-30e8-4684-84e5-bd21310fd42e.png"  width=30% 
-             height=30%>
+            <img src="https://user-images.githubusercontent.com/56079286/198826842-61862743-30e8-4684-84e5-bd21310fd42e.png"  width=15% 
+             height=15%>
             <img src="https://user-images.githubusercontent.com/56079286/198826850-979d52fb-20a1-4977-b873-3446597fccfe.png"  width=30% 
             height=30%>
         </p>
@@ -57,7 +57,7 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
     1.  Détection de mouvement : On
     1.  AI Detection: Off
     1.  Notifications d’activité: Off
-    1.  Notifications : Off
+        > Valider : Annuler 
     1.  Alarme de la caméra : Off
 1.  Carte microSD : Pas de carte microSD
 1.  Qualité vidéo : 360p
