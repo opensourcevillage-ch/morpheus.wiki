@@ -2,18 +2,21 @@ Les caméras Tapo C100 se configurent à l'aide le l'application TP-Link Tapo di
 
 ## Ajouter des caméras
 
-
 1.  Ouvrir l'application (TP-Link) Tapo et se connecter.
 1.  Alimenter la caméra
-     >  **Réinitialisation** : Lorsque la caméra est sous tension, appuyez sur le bouton Reset et maintenez-le enfoncé pendant au moins 5 secondes jusqu'à ce que la LED clignote en rouge. La caméra se réinitialise et redémarre. 
+     >  **Réinitialisation** : Lorsque la caméra est sous tension, appuyez sur le bouton Reset et maintenez-le enfoncé pendant au moins 5 
+     secondes jusqu'à ce que la LED clignote en rouge. La caméra se réinitialise et redémarre. 
 1.  Ajouter un appareil (en haut à gauche)
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/56079286/198826312-533bd5d0-f16a-44c0-a41a-7f486a66ea75.png"  width=30% height=30%>
-</p>
-    
-
+    <p align="center">
+      <img src="https://user-images.githubusercontent.com/56079286/198826312-533bd5d0-f16a-44c0-a41a-7f486a66ea75.png"  width=30% 
+      height=30%>
+    </p>
     1. Sélectionner Tapo C100
+    <p align="center">
+      <img src="https://user-images.githubusercontent.com/56079286/198826614-c45a2775-6e8b-44be-aa45-b0aef3d281df.png"  width=30% 
+      height=30%>
+    </p>
 3.  Suivre les instructions à l'écran
     1. Se connecter au Wi-Fi de la caméra
     1. Entrer le réseau Wi-Fi du site (réservé aux caméras) et saisir le mot de passe réseau
